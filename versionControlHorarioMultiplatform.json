@@ -1,22 +1,22 @@
 {
     "mobile": {
-        "versionCode": 10003,
-        "versionName": "1.0.3",
-        "downloadUrl": "https://github.com/pirrimori/acid/releases/download/ControlHorario-Multiplatform/ControlHorario-1.0.3.apk",
-        "sha256": "e55471640c200ae795832cd5ffe39c6491c6ba7b03d5a93fce64f31c791343a9",
-        "size": 17602856,
+        "versionCode": 10100,
+        "versionName": "1.1.0",
+        "downloadUrl": "https://github.com/pirrimori/acid/releases/download/ControlHorario-Multiplatform/ControlHorario-1.1.0.apk",
+        "sha256": "540bb1ea03d375fdc50914806e6b5e02b18dbeec606247f58737442c45593cbc",
+        "size": 25760713,
         "mandatory": false,
         "notes": "",
-        "signature": "k6Q+ElnQhez6KLWEJa7HP82/O9Idv75rY3YjNzYfAce69RdfGKp2MELLKU7ouSuJIt1NYmG5EJDbhfaw+tDRnQ=="
+        "signature": "afJppieey0c4iP+c7FpOK83Yw/WP0GJREAze21Hlh3Mb9mgHA4EvjK0F42oCrWgV2y3w2G1MV7o1RaOteX6icA=="
     },
     "desktop": {
-        "versionCode": 10003,
-        "versionName": "1.0.3",
-        "downloadUrl": "https://github.com/pirrimori/acid/releases/download/ControlHorario-Multiplatform/ControlHorario-1.0.3.msi",
-        "sha256": "325c18d63b9f4a4a7f0c6718d476d20c9cf79d44a9f80a645c95c8c5cd573bac",
-        "size": 287781616,
+        "versionCode": 10100,
+        "versionName": "1.1.0",
+        "downloadUrl": "https://github.com/pirrimori/acid/releases/download/ControlHorario-Multiplatform/ControlHorario-1.1.0.msi",
+        "sha256": "6d75f1b44b2742ba6cf60f3ab6c6f2e2bf72bec2b67f184756d7c595e147bdcd",
+        "size": 288490256,
         "mandatory": false,
         "notes": "",
-        "signature": "m4vPhywTP7RFpREkPb65QSeY/mfUfKzoOK0PFn0BuuGIm2KlUOyq33W/9Tt6YN97oi8pP6o3kranSuFhpJBTNw=="
+        "signature": "UslzVxocPuFn19c9JI6kqWKmW3F3YFS0Wx5HqqTYoc97H6TEmxvI4Ai8k0uoHT1QjCEm7ydXXOricgheKLefjw=="
     }
 }
