@@ -1,22 +1,22 @@
 {
     "mobile": {
-        "versionCode": 10101,
-        "versionName": "1.1.1",
-        "downloadUrl": "https://github.com/pirrimori/acid/releases/download/ObraFacil-Multiplatform/ObraFacil-Multiplatform-1.1.1-android-release.apk",
-        "sha256": "72b339ad1a457b79a3046878a76cc05cfeea58f0edb1512297267fa2b5d7de5b",
-        "size": 13984521,
+        "versionCode": 10102,
+        "versionName": "1.1.2",
+        "downloadUrl": "https://github.com/pirrimori/acid/releases/download/ObraFacil-Multiplatform/ObraFacil-Multiplatform-1.1.2-android-release.apk",
+        "sha256": "28d02fb36a4f62770aef96a9e3b2cd8f898e57ee8af252c176a3161d2f7bf285",
+        "size": 13996121,
         "mandatory": false,
-        "notes": "ObraFácil 1.1.1: sincronización por campos sin conflictos falsos y sin trabajo inútil; logotipo, diseño de cada presupuesto, fotos, orden y papelera de los bancos compartidos; pantallas que ya no se quedan cargando; presupuestos enviados editables; SVG en Android; todas las plantillas con todos los datos, y versiones visibles. Actualice los dos equipos.",
-        "signature": "SD1YfVtqz5KkAJ4BAXmkxriEVvJhQsUza9+JwnHY1iDWZH1GtizS0oLNh/KgmqQuSFlpmFzuhqaMlacuYjBQtw=="
+        "notes": "ObraFácil 1.1.2: logotipos a todo su tamaño en todas las plantillas; plantilla 32 con la cabecera limpia y plantilla 21 con la columna negra solo en la primera página; ordenar y filtrar por precio al explorar los bancos; las partidas de los bancos entran en el presupuesto sin pliegos ni metadatos.",
+        "signature": "M4z+uzyXC6ZNY3e1Qff21uzbTkCVsNQrOzF625HHobNLq966seGaQ0B9/Sksj2jZ19Nz56KnGkJ0SNW4pkLshw=="
     },
     "desktop": {
-        "versionCode": 10101,
-        "versionName": "1.1.1",
-        "downloadUrl": "https://github.com/pirrimori/acid/releases/download/ObraFacil-Multiplatform/ObraFacil-Multiplatform-1.1.1-windows.msi",
-        "sha256": "4c2e3e5a2c359e570299c5165e90041f4bb300bf312968ffb8046a9be43f9cc1",
-        "size": 253861888,
+        "versionCode": 10102,
+        "versionName": "1.1.2",
+        "downloadUrl": "https://github.com/pirrimori/acid/releases/download/ObraFacil-Multiplatform/ObraFacil-Multiplatform-1.1.2-windows.msi",
+        "sha256": "00742e0f95cb66fa582e36b302cc8190055c07dded48e38ed4d43d8d01403e91",
+        "size": 253906944,
         "mandatory": false,
-        "notes": "ObraFácil 1.1.1: sincronización por campos sin conflictos falsos y sin trabajo inútil; logotipo, diseño de cada presupuesto, fotos, orden y papelera de los bancos compartidos; pantallas que ya no se quedan cargando; presupuestos enviados editables; SVG en Android; todas las plantillas con todos los datos, y versiones visibles. Actualice los dos equipos.",
-        "signature": "HZ6+Tk8ouHcMSt+QSk9GZoXJdju3ct0c5hCZVcObLDS1vXiAaJdCbdUaaVQ0h65/MVWA6SQpljx+tEtpoPPygA=="
+        "notes": "ObraFácil 1.1.2: logotipos a todo su tamaño en todas las plantillas; plantilla 32 con la cabecera limpia y plantilla 21 con la columna negra solo en la primera página; ordenar y filtrar por precio al explorar los bancos; las partidas de los bancos entran en el presupuesto sin pliegos ni metadatos.",
+        "signature": "+gFfSV5ewte2Ui/wOebFAuiuKBQoqDiijO02dy5VYaoHiZUDR+WNruHcJUplFtTapTP6gto9SLL1cKtSh14hWw=="
     }
 }
