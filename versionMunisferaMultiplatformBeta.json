@@ -1,0 +1,26 @@
+{
+    "mobile":  {
+                   "product":  "MunisferaMultiplatformBeta",
+                   "versionCode":  10,
+                   "versionName":  "1.0.10-beta",
+                   "downloadUrl":  "https://github.com/pirrimori/acid/releases/download/Munisfera-Multiplatform/Munisfera-1.0.10-beta-android.apk",
+                   "sha256":  "74972eb687ed9c4679d46a355c890a5c2db7669cb1cd45c44aee1086ea4b93fe",
+                   "size":  33077532,
+                   "mandatory":  false,
+                   "minVersionCode":  0,
+                   "notes":  "MUNIX pasa a llamarse Munisfera: nueva identidad, mismo municipio conectado.",
+                   "signature":  "LHul8MJovY5jA+cyptDWZqEAvSArdyK0UZdXlvD5dXcrbzvnwlN+ebQcbeBu8nFhee2Iwa6XlBYDpXaXeXVmLw=="
+               },
+    "desktop":  {
+                    "product":  "MunisferaMultiplatformBeta",
+                    "versionCode":  10,
+                    "versionName":  "1.0.10-beta",
+                    "downloadUrl":  "https://github.com/pirrimori/acid/releases/download/Munisfera-Multiplatform/Munisfera-1.0.10-beta-windows-x64.msi",
+                    "sha256":  "c664855d80d01c0a0f5abc44979afa8c24980a7ec294d8b35d257d257449318e",
+                    "size":  254853120,
+                    "mandatory":  false,
+                    "minVersionCode":  0,
+                    "notes":  "MUNIX pasa a llamarse Munisfera: nueva identidad, mismo municipio conectado.",
+                    "signature":  "8YD3KT46uQcBtf/qQWotJPSZHogdNoGfxgBBv17D5PjvwOzf1byQUlOBtMQxHwQ5OxEIhDEK24qdFfem8mns2w=="
+                }
+}
