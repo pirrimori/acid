@@ -1,26 +1,26 @@
 {
     "mobile":  {
                    "product":  "MunisferaMultiplatformBeta",
-                   "versionCode":  10,
-                   "versionName":  "1.0.10-beta",
-                   "downloadUrl":  "https://github.com/pirrimori/acid/releases/download/Munisfera-Multiplatform/Munisfera-1.0.10-beta-android.apk",
-                   "sha256":  "74972eb687ed9c4679d46a355c890a5c2db7669cb1cd45c44aee1086ea4b93fe",
-                   "size":  33077532,
+                   "versionCode":  11,
+                   "versionName":  "1.0.0-beta",
+                   "downloadUrl":  "https://github.com/pirrimori/acid/releases/download/Munisfera-Multiplatform/Munisfera-1.0.0-beta-android.apk",
+                   "sha256":  "15cb05f5fd15eade4ec558e7f5425ce40afae3032583a065c9aa81bfecc4bf40",
+                   "size":  33208752,
                    "mandatory":  false,
                    "minVersionCode":  0,
-                   "notes":  "MUNIX pasa a llamarse Munisfera: nueva identidad, mismo municipio conectado.",
-                   "signature":  "LHul8MJovY5jA+cyptDWZqEAvSArdyK0UZdXlvD5dXcrbzvnwlN+ebQcbeBu8nFhee2Iwa6XlBYDpXaXeXVmLw=="
+                   "notes":  "Munisfera 1.0.0-beta: primera versión comercial. Peticiones ciudadanas, historial de incidencias, noticias programadas, citas de comercio, cierre de caja, licencias y suscripción decididas en el servidor, copia global 39 y más privacidad en la IA.",
+                   "signature":  "ge1tWFruW0MIs7wjPi7t6SeFc0BLcz+IW8Entrj6r+nOwJkStlX9qWHQWW8JsggRO8PR2WZdO9eZe2CMRXRYDw=="
                },
     "desktop":  {
                     "product":  "MunisferaMultiplatformBeta",
-                    "versionCode":  10,
-                    "versionName":  "1.0.10-beta",
-                    "downloadUrl":  "https://github.com/pirrimori/acid/releases/download/Munisfera-Multiplatform/Munisfera-1.0.10-beta-windows-x64.msi",
-                    "sha256":  "c664855d80d01c0a0f5abc44979afa8c24980a7ec294d8b35d257d257449318e",
-                    "size":  254853120,
+                    "versionCode":  11,
+                    "versionName":  "1.0.0-beta",
+                    "downloadUrl":  "https://github.com/pirrimori/acid/releases/download/Munisfera-Multiplatform/Munisfera-1.0.0-beta-windows-x64.msi",
+                    "sha256":  "71c2314f05e34a246fc13d024913d9c030f021fd72c9c0db49adfed19eaa86f5",
+                    "size":  255414272,
                     "mandatory":  false,
                     "minVersionCode":  0,
-                    "notes":  "MUNIX pasa a llamarse Munisfera: nueva identidad, mismo municipio conectado.",
-                    "signature":  "8YD3KT46uQcBtf/qQWotJPSZHogdNoGfxgBBv17D5PjvwOzf1byQUlOBtMQxHwQ5OxEIhDEK24qdFfem8mns2w=="
+                    "notes":  "Munisfera 1.0.0-beta: primera versión comercial. Peticiones ciudadanas, historial de incidencias, noticias programadas, citas de comercio, cierre de caja, licencias y suscripción decididas en el servidor, copia global 39 y más privacidad en la IA.",
+                    "signature":  "t81Hd9yrUI64cAk2BI+gwz59zOZ7rTG1dZ9d1n99J/lmXr8gIDt47uqF+AKdKYYEdEC/4sVCqf8vmcPa1C/uYw=="
                 }
 }
