@@ -1,6 +1,6 @@
 {
   "versionCode": 52,
-  "minVersionCode": "51",
+  "minVersionCode": "52",
   "downloadUrl": "https://play.google.com/store/apps/details?id=com.pirri_mori.firmapdf",
   "changelog": "• Mejorada la comparación de documentos PDF.\n• Zoom con dos dedos más fluido y preciso.\n• Corregidos errores al eliminar documentos del historial.\n• Se conserva el nombre original de los documentos.\n• Optimizada la gestión de archivos y eliminación de copias innecesarias.\n• Mejorada la compatibilidad con caracteres especiales en el OCR.\n• Mejorada la gestión de documentos protegidos con contraseña y firmas digitales.\n• Correcciones de errores y mejoras de estabilidad.\n•"
 }
