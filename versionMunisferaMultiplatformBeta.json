@@ -1,26 +1,26 @@
 {
     "mobile":  {
                    "product":  "MunisferaMultiplatformBeta",
-                   "versionCode":  12,
-                   "versionName":  "1.0.1-beta",
-                   "downloadUrl":  "https://github.com/pirrimori/acid/releases/download/Munisfera-Multiplatform/Munisfera-1.0.1-beta-android.apk",
-                   "sha256":  "12b8d159f53479d46f4856499ee04bb4669cfbab40a3e02b6a0626cd4ff3460a",
-                   "size":  33241520,
+                   "versionCode":  13,
+                   "versionName":  "1.1.0-beta",
+                   "downloadUrl":  "https://github.com/pirrimori/acid/releases/download/Munisfera-Multiplatform/Munisfera-1.1.0-beta-android.apk",
+                   "sha256":  "f997e5483cf1a280e0c827321edec830519d7becbe77597cafd031d031f6f6c3",
+                   "size":  33077748,
                    "mandatory":  false,
                    "minVersionCode":  0,
-                   "notes":  "Munisfera 1.0.1-beta: noticias enriquecidas, teléfono como dato de contacto sin SMS, cancelación de reservas de mesa y correcciones de restaurantes y comercios.",
-                   "signature":  "eooF1dCcMea5ltf06cwePdsh5A0JaBuzxGSU791mYCs+xEB3fOBq6/QjYV8aAkgJmA2vbg44TReQay6++QAQCQ=="
+                   "notes":  "Ajustes en la barra inferior y asistente como botón flotante, descuentos aplicables por concepto, platos con opciones, verificación del teléfono, guía de rutas y descarga con progreso real.",
+                   "signature":  "dtr8SY7FU1G22LHwypPrvd033h762negq31QXCVjap7qQ32B102OSrFoB8PVaL8PLKE+HqvPeH1WrQdE9gT5yw=="
                },
     "desktop":  {
                     "product":  "MunisferaMultiplatformBeta",
-                    "versionCode":  12,
-                    "versionName":  "1.0.1-beta",
-                    "downloadUrl":  "https://github.com/pirrimori/acid/releases/download/Munisfera-Multiplatform/Munisfera-1.0.1-beta-windows-x64.msi",
-                    "sha256":  "7025eaa6e3eaf93d9ea49f691d8fcdd0d377e95e68c0ab118e73a8cb5184482b",
-                    "size":  255528960,
+                    "versionCode":  13,
+                    "versionName":  "1.1.0-beta",
+                    "downloadUrl":  "https://github.com/pirrimori/acid/releases/download/Munisfera-Multiplatform/Munisfera-1.1.0-beta-windows-x64.msi",
+                    "sha256":  "9f15440bbec7ec3f9b4e49ebff3b073fd6137ddc098e12e4ac07c8971ef47353",
+                    "size":  256008192,
                     "mandatory":  false,
                     "minVersionCode":  0,
-                    "notes":  "Munisfera 1.0.1-beta: noticias enriquecidas, teléfono como dato de contacto sin SMS, cancelación de reservas de mesa y correcciones de restaurantes y comercios.",
-                    "signature":  "cVt01uzF11V/wiA8w5ow8ueFn9Rdh/AE6s4N+VVEMq4Rk2w1+AOQTwHDAsO9DWjSlk49okaI6eT7OE/+wmKZsA=="
+                    "notes":  "Ajustes en la barra inferior y asistente como botón flotante, descuentos aplicables por concepto, platos con opciones, verificación del teléfono, guía de rutas y descarga con progreso real.",
+                    "signature":  "9/rz7TkwIsw9PV0CZOTJM0fLYSX7n0TUqEY/tUSLPDCldENQvD7Yq5alOjaQMWKFuYZEGWXLX8NCuc6pg36/DA=="
                 }
 }
