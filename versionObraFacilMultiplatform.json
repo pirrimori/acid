@@ -1,22 +1,22 @@
 {
     "mobile": {
-        "versionCode": 10102,
-        "versionName": "1.1.2",
-        "downloadUrl": "https://github.com/pirrimori/acid/releases/download/ObraFacil-Multiplatform/ObraFacil-Multiplatform-1.1.2-android-release.apk",
-        "sha256": "28d02fb36a4f62770aef96a9e3b2cd8f898e57ee8af252c176a3161d2f7bf285",
-        "size": 13996121,
+        "versionCode": 10103,
+        "versionName": "1.1.3",
+        "downloadUrl": "https://github.com/pirrimori/acid/releases/download/ObraFacil-Multiplatform/ObraFacil-Multiplatform-1.1.3-android-release.apk",
+        "sha256": "29171fca2b9a18a58cfe3f56637b70b01f5ce668109e6b15931bc7842d8a4cd5",
+        "size": 14004437,
         "mandatory": false,
-        "notes": "ObraFácil 1.1.2: logotipos a todo su tamaño en todas las plantillas; plantilla 32 con la cabecera limpia y plantilla 21 con la columna negra solo en la primera página; ordenar y filtrar por precio al explorar los bancos; las partidas de los bancos entran en el presupuesto sin pliegos ni metadatos.",
-        "signature": "M4z+uzyXC6ZNY3e1Qff21uzbTkCVsNQrOzF625HHobNLq966seGaQ0B9/Sksj2jZ19Nz56KnGkJ0SNW4pkLshw=="
+        "notes": "ObraFácil 1.1.3: títulos de partida breves y claros en los presupuestos de la IA (Claude y Qwen), con las medidas y los materiales en la descripción; la IA organiza el presupuesto con los capítulos de «Mis partidas» sin duplicarlos; conexión con el ordenador más rápida (red local, Tailscale o VPN), sin reintentos continuos sin red y con los datos del teléfono visibles al momento; logotipo de la plantilla 32 a toda la altura y miniaturas de plantillas con el logotipo de ObraFácil; las barras de desplazamiento ya no tapan botones ni campos; cada dispositivo autorizado aparece una sola vez.",
+        "signature": "drllUa+qnzCSz6LN1UTDy4AyxPzzcryq53I5XwFaxLmxNloUITx9mgBduzkkBmUkRANab/HRtqEHUWH+3RgdmA=="
     },
     "desktop": {
-        "versionCode": 10102,
-        "versionName": "1.1.2",
-        "downloadUrl": "https://github.com/pirrimori/acid/releases/download/ObraFacil-Multiplatform/ObraFacil-Multiplatform-1.1.2-windows.msi",
-        "sha256": "00742e0f95cb66fa582e36b302cc8190055c07dded48e38ed4d43d8d01403e91",
-        "size": 253906944,
+        "versionCode": 10103,
+        "versionName": "1.1.3",
+        "downloadUrl": "https://github.com/pirrimori/acid/releases/download/ObraFacil-Multiplatform/ObraFacil-Multiplatform-1.1.3-windows.msi",
+        "sha256": "6e40b93b01ed27725a6f6935a75e38562934222adde13ec5a4349dc69ab62fbf",
+        "size": 253947904,
         "mandatory": false,
-        "notes": "ObraFácil 1.1.2: logotipos a todo su tamaño en todas las plantillas; plantilla 32 con la cabecera limpia y plantilla 21 con la columna negra solo en la primera página; ordenar y filtrar por precio al explorar los bancos; las partidas de los bancos entran en el presupuesto sin pliegos ni metadatos.",
-        "signature": "+gFfSV5ewte2Ui/wOebFAuiuKBQoqDiijO02dy5VYaoHiZUDR+WNruHcJUplFtTapTP6gto9SLL1cKtSh14hWw=="
+        "notes": "ObraFácil 1.1.3: títulos de partida breves y claros en los presupuestos de la IA (Claude y Qwen), con las medidas y los materiales en la descripción; la IA organiza el presupuesto con los capítulos de «Mis partidas» sin duplicarlos; conexión con el ordenador más rápida (red local, Tailscale o VPN), sin reintentos continuos sin red y con los datos del teléfono visibles al momento; logotipo de la plantilla 32 a toda la altura y miniaturas de plantillas con el logotipo de ObraFácil; las barras de desplazamiento ya no tapan botones ni campos; cada dispositivo autorizado aparece una sola vez.",
+        "signature": "dI3gC7nIc+CPxbYLxdmkN+UzGTCyWyEtvABBd46GlybE+dRZHxHTDppAsGNFzwRbUPZzk2ANhzwAjcYd7w9ZkQ=="
     }
 }
