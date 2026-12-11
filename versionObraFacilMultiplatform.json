@@ -1,22 +1,22 @@
 {
     "mobile": {
-        "versionCode": 10106,
-        "versionName": "1.1.6",
-        "downloadUrl": "https://github.com/pirrimori/acid/releases/download/ObraFacil-Multiplatform/ObraFacil-Multiplatform-1.1.6-android-release.apk",
-        "sha256": "cae4bc679141e3a6e1e0dbba43d8fd658f772444cb172d33495a31f1db644ad2",
-        "size": 27526190,
+        "versionCode": 10107,
+        "versionName": "1.1.7",
+        "downloadUrl": "https://github.com/pirrimori/acid/releases/download/ObraFacil-Multiplatform/ObraFacil-Multiplatform-1.1.7-android-release.apk",
+        "sha256": "afb04d1cb256932d89d7aea264b02dba43bd4f69914f685e702948506aac65db",
+        "size": 27535406,
         "mandatory": false,
-        "notes": "ObraFácil 1.1.6: propuestas editables: «Exportar como propuesta» e «Importar propuesta» en Presupuestos por IA y en el editor de presupuestos (archivo .obrafacil que se abre en Windows y Android con capítulos, partidas, descripciones, cantidades, precios y observaciones, siempre sin número oficial); PDF y vistas previas de todas las plantillas con los códigos completos, la descripción bajo el título con sus saltos de línea, filas que crecen con el texto y capítulos sin número repetido; textos de partidas en estilo oración respetando siglas, con aviso de dudas ortográficas; la IA completa la descripción técnica de las partidas que solo tienen título y marca lo que falte; «Mis partidas» → «Organizar códigos» (conservar los originales o estructurarlos por capítulo y subcapítulo, con vista previa); al aceptar un presupuesto, «Mis partidas» guarda los datos definitivos de cada partida; las partidas nuevas de la IA reciben el siguiente código de su capítulo (03.01.004); Qwen de este teléfono más útil sin conexión: entiende cada parte de la petición (por ejemplo la fachada y el andamio), respeta las medidas que usted da, propone los trabajos necesarios y opcionales, busca en «Mis partidas» y sus bancos sin inventar precios ni códigos, y dice cuándo la propuesta está incompleta.",
-        "signature": "fLDM8Ex7FCjHVz/SiOqKPdQSlpT93132X7xDiffTw81IW6JsHEQ6SwY9zYD/T87lwEliJZNRIEi0SfIgdNaxWg=="
+        "notes": "ObraFácil 1.1.7: las propuestas .obrafacil conservan descuentos, gastos generales, beneficio industrial, IVA y ajustes, y el presupuesto creado a partir de ellas tiene los mismos importes; «Organizar códigos» de «Mis partidas» funciona también con el servidor remoto; en el editor de presupuestos se puede editar la descomposición de cada partida («Editar descomposición», el precio pasa a ser su suma) y, al aceptar el presupuesto, la partida de «Mis partidas» guarda ese descompuesto; en el ordenador, «Detener» con su Qwen para el motor al momento.",
+        "signature": "BkOq45mNe/AhxABMPnKsQx44WS96R0/D6gWRDO9cOPKCWTozcG+lRhX3G8U2qkOAqqE9CJW+RPMxVOwSNc6P/w=="
     },
     "desktop": {
-        "versionCode": 10106,
-        "versionName": "1.1.6",
-        "downloadUrl": "https://github.com/pirrimori/acid/releases/download/ObraFacil-Multiplatform/ObraFacil-Multiplatform-1.1.6-windows.msi",
-        "sha256": "e25645d9d396cb286cdeeae2720009f302855541f3c9d6f215b7ab389de10a5e",
-        "size": 254291968,
+        "versionCode": 10107,
+        "versionName": "1.1.7",
+        "downloadUrl": "https://github.com/pirrimori/acid/releases/download/ObraFacil-Multiplatform/ObraFacil-Multiplatform-1.1.7-windows.msi",
+        "sha256": "2681f2654a1cbf45d6b210b66945ea4826c4b921135333d74eac8d63a5aedde8",
+        "size": 254337024,
         "mandatory": false,
-        "notes": "ObraFácil 1.1.6: propuestas editables: «Exportar como propuesta» e «Importar propuesta» en Presupuestos por IA y en el editor de presupuestos (archivo .obrafacil que se abre en Windows y Android con capítulos, partidas, descripciones, cantidades, precios y observaciones, siempre sin número oficial); PDF y vistas previas de todas las plantillas con los códigos completos, la descripción bajo el título con sus saltos de línea, filas que crecen con el texto y capítulos sin número repetido; textos de partidas en estilo oración respetando siglas, con aviso de dudas ortográficas; la IA completa la descripción técnica de las partidas que solo tienen título y marca lo que falte; «Mis partidas» → «Organizar códigos» (conservar los originales o estructurarlos por capítulo y subcapítulo, con vista previa); al aceptar un presupuesto, «Mis partidas» guarda los datos definitivos de cada partida; las partidas nuevas de la IA reciben el siguiente código de su capítulo (03.01.004).",
-        "signature": "LaN6/irFgWYSfbNizyoTaiShhKDeGOwZrqKn3ZwpRlmMPt4obBWSE0aNgBOm8IwT1PQ//2Tn8dmYS8mqpMbOkw=="
+        "notes": "ObraFácil 1.1.7: las propuestas .obrafacil conservan descuentos, gastos generales, beneficio industrial, IVA y ajustes, y el presupuesto creado a partir de ellas tiene los mismos importes; «Organizar códigos» de «Mis partidas» funciona también con el servidor remoto; en el editor de presupuestos se puede editar la descomposición de cada partida («Editar descomposición», el precio pasa a ser su suma) y, al aceptar el presupuesto, la partida de «Mis partidas» guarda ese descompuesto; «Detener» con el Qwen del ordenador para el motor al momento.",
+        "signature": "VkgjWqRcICF70uNhC2O/mWsDXToisWf0Wv02DTJL4nHkyWpM2G0DK/wb0M32+HSM5GtXWSsKA+FiVWgE3MfPcA=="
     }
 }
