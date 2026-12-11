@@ -1,22 +1,22 @@
 {
     "mobile": {
-        "versionCode": 10104,
-        "versionName": "1.1.4",
-        "downloadUrl": "https://github.com/pirrimori/acid/releases/download/ObraFacil-Multiplatform/ObraFacil-Multiplatform-1.1.4-android-release.apk",
-        "sha256": "a5135987f29c06e0f6588c679a4ba9a689ab1735246a888dcec963f1a9c64985",
-        "size": 27492466,
+        "versionCode": 10105,
+        "versionName": "1.1.5",
+        "downloadUrl": "https://github.com/pirrimori/acid/releases/download/ObraFacil-Multiplatform/ObraFacil-Multiplatform-1.1.5-android-release.apk",
+        "sha256": "512d3bddb1ffcd6fc31b7cd5b19ebc72214105836bbefc836a18222f7d6dfbbe",
+        "size": 27497226,
         "mandatory": false,
-        "notes": "ObraFácil 1.1.4: actualizaciones más claras: aviso con las novedades y el tamaño, progreso por etapas reales (descarga, verificación de integridad y firma, preparación e instalación), seguir en segundo plano y reintentar si falla; compartir presupuestos con otros usuarios de ObraFácil (archivo .obrafacil por correo, WhatsApp o carpeta) e importarlos como presupuesto nuevo y editable, sin necesitar los mismos bancos de precios; búsqueda de texto al explorar un banco de precios grande mucho más rápida (de minutos a milisegundos) y lista de bancos más rápida; «Qwen de este teléfono» como opción propia del selector de IA: sin conexión con el ordenador se usa automáticamente si hay un modelo descargado y al volver la conexión se vuelve a la IA seleccionada, y también se puede elegir a mano (tareas sencillas; procesador ARM de 64 bits; modelo en Ajustes → Inteligencia artificial); ver y liberar el espacio de los modelos de IA sin tocar sus datos, y guardarlos en una carpeta que se conserva al desinstalar para reutilizarlos sin descargar.",
-        "signature": "//xFgOqBK5+hfpFO3j1p2SUp7rOFbVsTqTG0Mw6zUoyu+MyJXa51uCIbth+I+h9cGCNfN6W53lA6KidTCzClcw=="
+        "notes": "ObraFácil 1.1.5: actualizaciones más claras: al terminar la descarga, un aviso «Actualización lista para instalar» con «Ahora no» o «Instalar» que explica qué va a pasar, y al volver a abrir, «Actualización instalada correctamente» solo si se ha instalado de verdad; el cambio de IA en el selector es inmediato, sin esperar a una sincronización; la pantalla Presupuestos ya no tiene el botón «Con IA» (la IA sigue en su apartado «Presupuestos por IA»); Qwen de este teléfono: «Detener» corta de verdad y libera la memoria, una consulta que pasa de 4 minutos se detiene con un aviso en vez de quedarse colgada, menos trabajo para el modelo pequeño en peticiones sencillas, y si no puede con la tarea lo dice sin inventar partidas; nunca envía nada al ordenador.",
+        "signature": "IT5MeI/LAR1NdTrbASIqC0wKKNHSJZZQVoN41+zaxFo3VuHFce2PXAQNjW5kSHvwfCezQT5STrhqtmAwefMNfQ=="
     },
     "desktop": {
-        "versionCode": 10104,
-        "versionName": "1.1.4",
-        "downloadUrl": "https://github.com/pirrimori/acid/releases/download/ObraFacil-Multiplatform/ObraFacil-Multiplatform-1.1.4-windows.msi",
-        "sha256": "bff167b3ad866bb186ac553ff2c89b72a06fdca4ee615127dea98f742e1459dc",
-        "size": 254148608,
+        "versionCode": 10105,
+        "versionName": "1.1.5",
+        "downloadUrl": "https://github.com/pirrimori/acid/releases/download/ObraFacil-Multiplatform/ObraFacil-Multiplatform-1.1.5-windows.msi",
+        "sha256": "3ae85dffd8c94155fa098eea1baf10547cff630e62bb6e26e891e1feffa3ee18",
+        "size": 254152704,
         "mandatory": false,
-        "notes": "ObraFácil 1.1.4: actualizaciones más claras: aviso con las novedades y el tamaño, progreso por etapas reales (descarga, verificación de integridad y firma, preparación e instalación), seguir en segundo plano y reintentar si falla; compartir presupuestos con otros usuarios de ObraFácil (archivo .obrafacil por correo, WhatsApp o carpeta) e importarlos como presupuesto nuevo y editable, sin necesitar los mismos bancos de precios; búsqueda de texto al explorar un banco de precios grande mucho más rápida (de minutos a milisegundos) y lista de bancos más rápida.",
-        "signature": "Ahg5fzF+ik/9U+PpmoZFAqXAGctsqbFjbdDjQd+gcPYAkegorE1xjWzk8GpznEG3xCjgE/FADA9Lni1ioVYyIg=="
+        "notes": "ObraFácil 1.1.5: actualizaciones más claras: al terminar la descarga, un aviso «Actualización lista para instalar» con «Ahora no» o «Instalar» que explica qué va a pasar, y al volver a abrir, «Actualización instalada correctamente» solo si se ha instalado de verdad; el cambio de IA en el selector es inmediato, sin esperar a una sincronización; la pantalla Presupuestos ya no tiene el botón «Con IA» (la IA sigue en su apartado «Presupuestos por IA»).",
+        "signature": "/0lNQwKs9CTa+nJrwwD3Yod+rvFTXjBu9XUqde58Wqztv8E8kjtNKx+aUJncBviNA7Q37b+sXUD4kdt7cjo05Q=="
     }
 }
