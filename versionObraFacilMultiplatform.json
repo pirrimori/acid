@@ -3,20 +3,20 @@
         "versionCode": 10104,
         "versionName": "1.1.4",
         "downloadUrl": "https://github.com/pirrimori/acid/releases/download/ObraFacil-Multiplatform/ObraFacil-Multiplatform-1.1.4-android-release.apk",
-        "sha256": "f97defb9ae799ecc91b500ae288e1723f2acb577abb3d7f7efdbd35e7d1084e9",
-        "size": 27489814,
+        "sha256": "a5135987f29c06e0f6588c679a4ba9a689ab1735246a888dcec963f1a9c64985",
+        "size": 27492466,
         "mandatory": false,
-        "notes": "ObraFácil 1.1.4: actualizaciones más claras: aviso con las novedades y el tamaño, progreso por etapas reales (descarga, verificación de integridad y firma, preparación e instalación), seguir en segundo plano y reintentar si falla; compartir presupuestos con otros usuarios de ObraFácil (archivo .obrafacil por correo, WhatsApp o carpeta) e importarlos como presupuesto nuevo y editable, sin necesitar los mismos bancos de precios; búsqueda de texto al explorar un banco de precios grande mucho más rápida (de minutos a milisegundos) y lista de bancos más rápida; Qwen en el propio teléfono para tareas sencillas cuando no hay conexión con el ordenador (procesador ARM de 64 bits y modelo descargado en Ajustes → Inteligencia artificial); ver y liberar el espacio de los modelos de IA sin tocar sus datos, y guardarlos en una carpeta que se conserva al desinstalar para reutilizarlos sin descargar.",
-        "signature": "J+K29+0roOMonDxSGIS8V/HsNLH//G1JRnitpeA4MavuyJCQFDOYMzdky5BMjGvEnmOva57XLozsiPSJxk9OHQ=="
+        "notes": "ObraFácil 1.1.4: actualizaciones más claras: aviso con las novedades y el tamaño, progreso por etapas reales (descarga, verificación de integridad y firma, preparación e instalación), seguir en segundo plano y reintentar si falla; compartir presupuestos con otros usuarios de ObraFácil (archivo .obrafacil por correo, WhatsApp o carpeta) e importarlos como presupuesto nuevo y editable, sin necesitar los mismos bancos de precios; búsqueda de texto al explorar un banco de precios grande mucho más rápida (de minutos a milisegundos) y lista de bancos más rápida; «Qwen de este teléfono» como opción propia del selector de IA: sin conexión con el ordenador se usa automáticamente si hay un modelo descargado y al volver la conexión se vuelve a la IA seleccionada, y también se puede elegir a mano (tareas sencillas; procesador ARM de 64 bits; modelo en Ajustes → Inteligencia artificial); ver y liberar el espacio de los modelos de IA sin tocar sus datos, y guardarlos en una carpeta que se conserva al desinstalar para reutilizarlos sin descargar.",
+        "signature": "//xFgOqBK5+hfpFO3j1p2SUp7rOFbVsTqTG0Mw6zUoyu+MyJXa51uCIbth+I+h9cGCNfN6W53lA6KidTCzClcw=="
     },
     "desktop": {
         "versionCode": 10104,
         "versionName": "1.1.4",
         "downloadUrl": "https://github.com/pirrimori/acid/releases/download/ObraFacil-Multiplatform/ObraFacil-Multiplatform-1.1.4-windows.msi",
-        "sha256": "9fe7b1b9f9247e74f7b4a847ba89a6afc868bc76cb8529be8428891bcd4413b4",
-        "size": 254140416,
+        "sha256": "bff167b3ad866bb186ac553ff2c89b72a06fdca4ee615127dea98f742e1459dc",
+        "size": 254148608,
         "mandatory": false,
         "notes": "ObraFácil 1.1.4: actualizaciones más claras: aviso con las novedades y el tamaño, progreso por etapas reales (descarga, verificación de integridad y firma, preparación e instalación), seguir en segundo plano y reintentar si falla; compartir presupuestos con otros usuarios de ObraFácil (archivo .obrafacil por correo, WhatsApp o carpeta) e importarlos como presupuesto nuevo y editable, sin necesitar los mismos bancos de precios; búsqueda de texto al explorar un banco de precios grande mucho más rápida (de minutos a milisegundos) y lista de bancos más rápida.",
-        "signature": "DVKN6ikV322ILCNLlOMNEoWMbPzdkC9lEzLu3IzgZKOW2wzmwJQDPKS03lC8Ux64A9hV4NnkLW+vyVbon1zCVQ=="
+        "signature": "Ahg5fzF+ik/9U+PpmoZFAqXAGctsqbFjbdDjQd+gcPYAkegorE1xjWzk8GpznEG3xCjgE/FADA9Lni1ioVYyIg=="
     }
 }
