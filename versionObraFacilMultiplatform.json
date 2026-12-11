@@ -1,22 +1,22 @@
 {
     "mobile": {
-        "versionCode": 10107,
-        "versionName": "1.1.7",
-        "downloadUrl": "https://github.com/pirrimori/acid/releases/download/ObraFacil-Multiplatform/ObraFacil-Multiplatform-1.1.7-android-release.apk",
-        "sha256": "afb04d1cb256932d89d7aea264b02dba43bd4f69914f685e702948506aac65db",
-        "size": 27535406,
+        "versionCode": 10108,
+        "versionName": "1.1.8",
+        "downloadUrl": "https://github.com/pirrimori/acid/releases/download/ObraFacil-Multiplatform/ObraFacil-Multiplatform-1.1.8-android-release.apk",
+        "sha256": "22c181321c91a30a0bd164eb47e82b236acde2d2c99020be9a35b0e32f218088",
+        "size": 27536458,
         "mandatory": false,
-        "notes": "ObraFácil 1.1.7: las propuestas .obrafacil conservan descuentos, gastos generales, beneficio industrial, IVA y ajustes, y el presupuesto creado a partir de ellas tiene los mismos importes; «Organizar códigos» de «Mis partidas» funciona también con el servidor remoto; en el editor de presupuestos se puede editar la descomposición de cada partida («Editar descomposición», el precio pasa a ser su suma) y, al aceptar el presupuesto, la partida de «Mis partidas» guarda ese descompuesto; en el ordenador, «Detener» con su Qwen para el motor al momento.",
-        "signature": "BkOq45mNe/AhxABMPnKsQx44WS96R0/D6gWRDO9cOPKCWTozcG+lRhX3G8U2qkOAqqE9CJW+RPMxVOwSNc6P/w=="
+        "notes": "ObraFácil 1.1.8: en Ajustes → «Versión y actualizaciones», «Web oficial: obrafacil.pages.dev», que abre la web oficial en el navegador.",
+        "signature": "2q54MRlc5JRCStU/A/XGPOWcXMo/l8eCPkD4GMHDHpZ5qB5swsR0ugpNLoil/pQ5EJv5yarkzMGSU4z/JBuRBw=="
     },
     "desktop": {
-        "versionCode": 10107,
-        "versionName": "1.1.7",
-        "downloadUrl": "https://github.com/pirrimori/acid/releases/download/ObraFacil-Multiplatform/ObraFacil-Multiplatform-1.1.7-windows.msi",
-        "sha256": "2681f2654a1cbf45d6b210b66945ea4826c4b921135333d74eac8d63a5aedde8",
-        "size": 254337024,
+        "versionCode": 10108,
+        "versionName": "1.1.8",
+        "downloadUrl": "https://github.com/pirrimori/acid/releases/download/ObraFacil-Multiplatform/ObraFacil-Multiplatform-1.1.8-windows.msi",
+        "sha256": "9a534a5d9f194a4ed33aa2a0c9df80bbe9db9df5ec3dfde8857c8f370b602183",
+        "size": 254349312,
         "mandatory": false,
-        "notes": "ObraFácil 1.1.7: las propuestas .obrafacil conservan descuentos, gastos generales, beneficio industrial, IVA y ajustes, y el presupuesto creado a partir de ellas tiene los mismos importes; «Organizar códigos» de «Mis partidas» funciona también con el servidor remoto; en el editor de presupuestos se puede editar la descomposición de cada partida («Editar descomposición», el precio pasa a ser su suma) y, al aceptar el presupuesto, la partida de «Mis partidas» guarda ese descompuesto; «Detener» con el Qwen del ordenador para el motor al momento.",
-        "signature": "VkgjWqRcICF70uNhC2O/mWsDXToisWf0Wv02DTJL4nHkyWpM2G0DK/wb0M32+HSM5GtXWSsKA+FiVWgE3MfPcA=="
+        "notes": "ObraFácil 1.1.8: al terminar una actualización, ObraFácil se abre en el acto, sin esperar al servicio; si el servicio está preparando la base de datos (copia de seguridad, comprobación de la copia y actualización de su estructura, que se conservan íntegras), la ventana aparece al momento con «Preparando la base de datos…», la etapa real y el tiempo que lleva, y si hay un fallo real explica el motivo; en Ajustes → «Versión y actualizaciones», «Web oficial: obrafacil.pages.dev».",
+        "signature": "f7uQNrrlwOhpJXtcESLtpwf9mKGz/4G4U5G6R3WHKRhXWbasy3FNFffolNzmescDPrhdoatCwZkChEL0/iEUvg=="
     }
 }
