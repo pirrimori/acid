@@ -1,6 +1,0 @@
-{
-  "versionCode": 53,
-  "minVersionCode": "52",
-  "downloadUrl": "https://play.google.com/store/apps/details?id=com.pirri_mori.firmapdf",
-  "changelog": "• Apertura de documentos PDF mucho más rápida.\n• Optimizada la apertura de archivos desde Historial y Recientes.\n• Corregida la visualización de páginas horizontales y documentos con diferentes orientaciones.\n• Zoom con dos dedos más preciso, fluido y nítido.\n• Mejorado el desplazamiento por documentos de muchas páginas.\n• Reducido el consumo de memoria."
-}
