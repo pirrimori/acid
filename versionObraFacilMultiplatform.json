@@ -1,22 +1,22 @@
 {
     "mobile": {
-        "versionCode": 10105,
-        "versionName": "1.1.5",
-        "downloadUrl": "https://github.com/pirrimori/acid/releases/download/ObraFacil-Multiplatform/ObraFacil-Multiplatform-1.1.5-android-release.apk",
-        "sha256": "512d3bddb1ffcd6fc31b7cd5b19ebc72214105836bbefc836a18222f7d6dfbbe",
-        "size": 27497226,
+        "versionCode": 10106,
+        "versionName": "1.1.6",
+        "downloadUrl": "https://github.com/pirrimori/acid/releases/download/ObraFacil-Multiplatform/ObraFacil-Multiplatform-1.1.6-android-release.apk",
+        "sha256": "cae4bc679141e3a6e1e0dbba43d8fd658f772444cb172d33495a31f1db644ad2",
+        "size": 27526190,
         "mandatory": false,
-        "notes": "ObraFácil 1.1.5: actualizaciones más claras: al terminar la descarga, un aviso «Actualización lista para instalar» con «Ahora no» o «Instalar» que explica qué va a pasar, y al volver a abrir, «Actualización instalada correctamente» solo si se ha instalado de verdad; el cambio de IA en el selector es inmediato, sin esperar a una sincronización; la pantalla Presupuestos ya no tiene el botón «Con IA» (la IA sigue en su apartado «Presupuestos por IA»); Qwen de este teléfono: «Detener» corta de verdad y libera la memoria, una consulta que pasa de 4 minutos se detiene con un aviso en vez de quedarse colgada, menos trabajo para el modelo pequeño en peticiones sencillas, y si no puede con la tarea lo dice sin inventar partidas; nunca envía nada al ordenador.",
-        "signature": "IT5MeI/LAR1NdTrbASIqC0wKKNHSJZZQVoN41+zaxFo3VuHFce2PXAQNjW5kSHvwfCezQT5STrhqtmAwefMNfQ=="
+        "notes": "ObraFácil 1.1.6: propuestas editables: «Exportar como propuesta» e «Importar propuesta» en Presupuestos por IA y en el editor de presupuestos (archivo .obrafacil que se abre en Windows y Android con capítulos, partidas, descripciones, cantidades, precios y observaciones, siempre sin número oficial); PDF y vistas previas de todas las plantillas con los códigos completos, la descripción bajo el título con sus saltos de línea, filas que crecen con el texto y capítulos sin número repetido; textos de partidas en estilo oración respetando siglas, con aviso de dudas ortográficas; la IA completa la descripción técnica de las partidas que solo tienen título y marca lo que falte; «Mis partidas» → «Organizar códigos» (conservar los originales o estructurarlos por capítulo y subcapítulo, con vista previa); al aceptar un presupuesto, «Mis partidas» guarda los datos definitivos de cada partida; las partidas nuevas de la IA reciben el siguiente código de su capítulo (03.01.004); Qwen de este teléfono más útil sin conexión: entiende cada parte de la petición (por ejemplo la fachada y el andamio), respeta las medidas que usted da, propone los trabajos necesarios y opcionales, busca en «Mis partidas» y sus bancos sin inventar precios ni códigos, y dice cuándo la propuesta está incompleta.",
+        "signature": "fLDM8Ex7FCjHVz/SiOqKPdQSlpT93132X7xDiffTw81IW6JsHEQ6SwY9zYD/T87lwEliJZNRIEi0SfIgdNaxWg=="
     },
     "desktop": {
-        "versionCode": 10105,
-        "versionName": "1.1.5",
-        "downloadUrl": "https://github.com/pirrimori/acid/releases/download/ObraFacil-Multiplatform/ObraFacil-Multiplatform-1.1.5-windows.msi",
-        "sha256": "3ae85dffd8c94155fa098eea1baf10547cff630e62bb6e26e891e1feffa3ee18",
-        "size": 254152704,
+        "versionCode": 10106,
+        "versionName": "1.1.6",
+        "downloadUrl": "https://github.com/pirrimori/acid/releases/download/ObraFacil-Multiplatform/ObraFacil-Multiplatform-1.1.6-windows.msi",
+        "sha256": "e25645d9d396cb286cdeeae2720009f302855541f3c9d6f215b7ab389de10a5e",
+        "size": 254291968,
         "mandatory": false,
-        "notes": "ObraFácil 1.1.5: actualizaciones más claras: al terminar la descarga, un aviso «Actualización lista para instalar» con «Ahora no» o «Instalar» que explica qué va a pasar, y al volver a abrir, «Actualización instalada correctamente» solo si se ha instalado de verdad; el cambio de IA en el selector es inmediato, sin esperar a una sincronización; la pantalla Presupuestos ya no tiene el botón «Con IA» (la IA sigue en su apartado «Presupuestos por IA»).",
-        "signature": "/0lNQwKs9CTa+nJrwwD3Yod+rvFTXjBu9XUqde58Wqztv8E8kjtNKx+aUJncBviNA7Q37b+sXUD4kdt7cjo05Q=="
+        "notes": "ObraFácil 1.1.6: propuestas editables: «Exportar como propuesta» e «Importar propuesta» en Presupuestos por IA y en el editor de presupuestos (archivo .obrafacil que se abre en Windows y Android con capítulos, partidas, descripciones, cantidades, precios y observaciones, siempre sin número oficial); PDF y vistas previas de todas las plantillas con los códigos completos, la descripción bajo el título con sus saltos de línea, filas que crecen con el texto y capítulos sin número repetido; textos de partidas en estilo oración respetando siglas, con aviso de dudas ortográficas; la IA completa la descripción técnica de las partidas que solo tienen título y marca lo que falte; «Mis partidas» → «Organizar códigos» (conservar los originales o estructurarlos por capítulo y subcapítulo, con vista previa); al aceptar un presupuesto, «Mis partidas» guarda los datos definitivos de cada partida; las partidas nuevas de la IA reciben el siguiente código de su capítulo (03.01.004).",
+        "signature": "LaN6/irFgWYSfbNizyoTaiShhKDeGOwZrqKn3ZwpRlmMPt4obBWSE0aNgBOm8IwT1PQ//2Tn8dmYS8mqpMbOkw=="
     }
 }
