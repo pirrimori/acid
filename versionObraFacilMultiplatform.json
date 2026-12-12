@@ -1,22 +1,22 @@
 {
     "mobile": {
-        "versionCode": 10108,
-        "versionName": "1.1.8",
-        "downloadUrl": "https://github.com/pirrimori/acid/releases/download/ObraFacil-Multiplatform/ObraFacil-Multiplatform-1.1.8-android-release.apk",
-        "sha256": "22c181321c91a30a0bd164eb47e82b236acde2d2c99020be9a35b0e32f218088",
-        "size": 27536458,
+        "versionCode": 10109,
+        "versionName": "1.1.9",
+        "downloadUrl": "https://github.com/pirrimori/acid/releases/download/ObraFacil-Multiplatform/ObraFacil-Multiplatform-1.1.9-android-release.apk",
+        "sha256": "55916f028cfdcdd7f10ce8c598c42682b9053f9e2c7d1fe0b008a2dc25d6ad61",
+        "size": 27558450,
         "mandatory": false,
-        "notes": "ObraFácil 1.1.8: en Ajustes → «Versión y actualizaciones», «Web oficial: obrafacil.pages.dev», que abre la web oficial en el navegador.",
-        "signature": "2q54MRlc5JRCStU/A/XGPOWcXMo/l8eCPkD4GMHDHpZ5qB5swsR0ugpNLoil/pQ5EJv5yarkzMGSU4z/JBuRBw=="
+        "notes": "ObraFácil 1.1.9: reconexión con el ordenador al cambiar entre wifi y datos y al cambiar su dirección, sin volver a emparejar, y aviso si el ordenador usa Tailscale y este teléfono no; sincronización sin bloqueos ni falsos «Sincronizado» (fotos, versiones y clientes se conservan); la IA ya no inventa mediciones (cada cantidad con su origen comprobado, o como estimación o pendiente) y avisa cuando una partida está en un capítulo que no le corresponde, con «Mover» o «Dejar aquí».",
+        "signature": "q3K3+dm5QoH9QjYm6Gb3azAI4Bby+Eu/EvDLf7azQ/HUV/YGdsq0g7sdDq4YwrRFI81Bff1GDKYfB18MNNLH+g=="
     },
     "desktop": {
-        "versionCode": 10108,
-        "versionName": "1.1.8",
-        "downloadUrl": "https://github.com/pirrimori/acid/releases/download/ObraFacil-Multiplatform/ObraFacil-Multiplatform-1.1.8-windows.msi",
-        "sha256": "9a534a5d9f194a4ed33aa2a0c9df80bbe9db9df5ec3dfde8857c8f370b602183",
-        "size": 254349312,
+        "versionCode": 10109,
+        "versionName": "1.1.9",
+        "downloadUrl": "https://github.com/pirrimori/acid/releases/download/ObraFacil-Multiplatform/ObraFacil-Multiplatform-1.1.9-windows.msi",
+        "sha256": "010ca9d9d8f89252343319912609e0c54484f316cedb141e0e3686009b5b3d35",
+        "size": 254464000,
         "mandatory": false,
-        "notes": "ObraFácil 1.1.8: al terminar una actualización, ObraFácil se abre en el acto, sin esperar al servicio; si el servicio está preparando la base de datos (copia de seguridad, comprobación de la copia y actualización de su estructura, que se conservan íntegras), la ventana aparece al momento con «Preparando la base de datos…», la etapa real y el tiempo que lleva, y si hay un fallo real explica el motivo; en Ajustes → «Versión y actualizaciones», «Web oficial: obrafacil.pages.dev».",
-        "signature": "f7uQNrrlwOhpJXtcESLtpwf9mKGz/4G4U5G6R3WHKRhXWbasy3FNFffolNzmescDPrhdoatCwZkChEL0/iEUvg=="
+        "notes": "ObraFácil 1.1.9: conexión con el teléfono más fiable (el ordenador anuncia sus direcciones y el teléfono las aprende sin volver a emparejar; aviso claro si falta Tailscale o la red es pública, y regla del cortafuegos para Tailscale); sincronización sin bloqueos ni falsos «Sincronizado» (fotos, versiones y clientes homónimos se conservan, y un conflicto se puede dejar solo en este equipo); búsquedas y bancos más rápidos e importar un presupuesto compartido unas diez veces más rápido; la IA ya no inventa mediciones: cada cantidad dice si sale del documento (página y cita comprobadas), de un cálculo o de lo que usted ha escrito, y si no queda como estimación o pendiente; la cantidad de un presupuesto con precios ya no se confunde con el precio; aviso cuando una partida está en un capítulo que no le corresponde, con «Mover» o «Dejar aquí».",
+        "signature": "73Z2Tc2+294g4EK3VSWx2MeCj2PO6FiH4+PWTXD9ZtxnT4DDNJrfLOmmE5FTGzuVCcQMhgmDP4eMeZVT9td3+Q=="
     }
 }
