@@ -1,27 +1,27 @@
 {
     "mobile":  {
-                   "versionCode":  10116,
-                   "versionName":  "1.1.16",
-                   "downloadUrl":  "https://github.com/pirrimori/acid/releases/download/JoinAceKMP/JoinAce-1.1.16-mobile-tablet-release.apk",
-                   "size":  24472872,
+                   "versionCode":  10117,
+                   "versionName":  "1.1.17",
+                   "downloadUrl":  "https://github.com/pirrimori/acid/releases/download/JoinAceKMP/JoinAce-1.1.17-mobile-tablet-release.apk",
+                   "size":  23148459,
                    "mandatory":  false,
-                   "notes":  "Actualizaciones más claras: busca versiones desde Ajustes \u003e Versión, ves cada paso de la descarga y, si instalas más tarde, la descarga se conserva. Además: grabaciones y MultiView más estables al salir de la app, guía y búsqueda más rápidas, mensajes de error más claros y una sola ventana de JoinAce en Windows."
+                   "notes":  "Logo oficial de JoinAce en toda la app. En móvil y tablet, el reproductor reducido puede ser una ventana flotante: mantenla pulsada para moverla donde quieras y recordará su sitio (Ajustes \u003e Reproducción \u003e Reproductor reducido). Botones del flotante más cómodos. En Windows, la ventana flotante recuerda su posición y tamaño. «Canal anterior» sigue funcionando después de cerrar JoinAce."
                },
     "tv":  {
-               "versionCode":  10116,
-               "versionName":  "1.1.16",
-               "downloadUrl":  "https://github.com/pirrimori/acid/releases/download/JoinAceKMP/JoinAce-1.1.16-tv-release.apk",
-               "size":  24472872,
+               "versionCode":  10117,
+               "versionName":  "1.1.17",
+               "downloadUrl":  "https://github.com/pirrimori/acid/releases/download/JoinAceKMP/JoinAce-1.1.17-tv-release.apk",
+               "size":  23148459,
                "mandatory":  false,
-               "notes":  "Actualizaciones más claras: busca versiones desde Ajustes \u003e Versión, ves cada paso de la descarga y, si instalas más tarde, la descarga se conserva. Además: grabaciones y MultiView más estables al salir de la app, guía y búsqueda más rápidas, mensajes de error más claros y una sola ventana de JoinAce en Windows."
+               "notes":  "Logo oficial de JoinAce en toda la app. En móvil y tablet, el reproductor reducido puede ser una ventana flotante: mantenla pulsada para moverla donde quieras y recordará su sitio (Ajustes \u003e Reproducción \u003e Reproductor reducido). Botones del flotante más cómodos. En Windows, la ventana flotante recuerda su posición y tamaño. «Canal anterior» sigue funcionando después de cerrar JoinAce."
            },
     "desktop":  {
-                    "versionCode":  10116,
-                    "versionName":  "1.1.16",
-                    "downloadUrl":  "https://github.com/pirrimori/acid/releases/download/JoinAceKMP/JoinAce-1.1.16-windows.msi",
-                    "sha256":  "707e89a00ad38e19f00c42d2c596ed4f6a0d90efccc946a30eb93d5858610505",
-                    "size":  340697360,
+                    "versionCode":  10117,
+                    "versionName":  "1.1.17",
+                    "downloadUrl":  "https://github.com/pirrimori/acid/releases/download/JoinAceKMP/JoinAce-1.1.17-windows.msi",
+                    "sha256":  "40cbb124f38126cba7a9e62e5031a1f3b2e216528320d42222b88d69ec095970",
+                    "size":  340824336,
                     "mandatory":  false,
-                    "notes":  "Actualizaciones más claras: busca versiones desde Ajustes \u003e Versión, ves cada paso de la descarga y, si instalas más tarde, la descarga se conserva. Además: grabaciones y MultiView más estables al salir de la app, guía y búsqueda más rápidas, mensajes de error más claros y una sola ventana de JoinAce en Windows."
+                    "notes":  "Logo oficial de JoinAce en toda la app. En móvil y tablet, el reproductor reducido puede ser una ventana flotante: mantenla pulsada para moverla donde quieras y recordará su sitio (Ajustes \u003e Reproducción \u003e Reproductor reducido). Botones del flotante más cómodos. En Windows, la ventana flotante recuerda su posición y tamaño. «Canal anterior» sigue funcionando después de cerrar JoinAce."
                 }
 }
