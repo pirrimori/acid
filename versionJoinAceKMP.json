@@ -1,29 +1,27 @@
 {
     "mobile":  {
-                   "versionCode":  10115,
-                   "versionName":  "1.1.15",
-                   "downloadUrl":  "https://github.com/pirrimori/acid/releases/download/JoinAceKMP/JoinAce-1.1.15-mobile-tablet-release.apk",
-                   "sha256":  "64c0d30aa7fe26d43c78fc3ac4f85abae5e0d6d9465576c2838ef1920824fc28",
-                   "size":  25148193,
+                   "versionCode":  10116,
+                   "versionName":  "1.1.16",
+                   "downloadUrl":  "https://github.com/pirrimori/acid/releases/download/JoinAceKMP/JoinAce-1.1.16-mobile-tablet-release.apk",
+                   "size":  24472872,
                    "mandatory":  false,
-                   "notes":  "Xtream más estable: al añadir o actualizar una lista ya no se envían inicios de sesión ni peticiones repetidas, y el diagnóstico Xtream (Ajustes \u003e Diagnóstico \u003e Logs) recoge más datos para analizar rechazos del servidor."
+                   "notes":  "Actualizaciones más claras: busca versiones desde Ajustes \u003e Versión, ves cada paso de la descarga y, si instalas más tarde, la descarga se conserva. Además: grabaciones y MultiView más estables al salir de la app, guía y búsqueda más rápidas, mensajes de error más claros y una sola ventana de JoinAce en Windows."
                },
-    "desktop":  {
-                    "versionCode":  10115,
-                    "versionName":  "1.1.15",
-                    "downloadUrl":  "https://github.com/pirrimori/acid/releases/download/JoinAceKMP/JoinAce-1.1.15-windows.msi",
-                    "sha256":  "e3d5bc8551f1fc357f423a6492c7916f325f70dbeaf5f8eb047cb4dfbbbfd3f4",
-                    "size":  342040848,
-                    "mandatory":  false,
-                    "notes":  "Xtream más estable: al añadir o actualizar una lista ya no se envían inicios de sesión ni peticiones repetidas, y el diagnóstico Xtream (Ajustes \u003e Diagnóstico \u003e Logs) recoge más datos para analizar rechazos del servidor."
-                },
     "tv":  {
-               "versionCode":  10115,
-               "versionName":  "1.1.15",
-               "downloadUrl":  "https://github.com/pirrimori/acid/releases/download/JoinAceKMP/JoinAce-1.1.15-tv-release.apk",
-               "sha256":  "939855808755d9aa14f0906a40c5db2cc8106364a83901c674d6494479a36e3e",
-               "size":  25148189,
+               "versionCode":  10116,
+               "versionName":  "1.1.16",
+               "downloadUrl":  "https://github.com/pirrimori/acid/releases/download/JoinAceKMP/JoinAce-1.1.16-tv-release.apk",
+               "size":  24472872,
                "mandatory":  false,
-               "notes":  "Xtream más estable: al añadir o actualizar una lista ya no se envían inicios de sesión ni peticiones repetidas, y el diagnóstico Xtream (Ajustes \u003e Diagnóstico \u003e Logs) recoge más datos para analizar rechazos del servidor."
-           }
+               "notes":  "Actualizaciones más claras: busca versiones desde Ajustes \u003e Versión, ves cada paso de la descarga y, si instalas más tarde, la descarga se conserva. Además: grabaciones y MultiView más estables al salir de la app, guía y búsqueda más rápidas, mensajes de error más claros y una sola ventana de JoinAce en Windows."
+           },
+    "desktop":  {
+                    "versionCode":  10116,
+                    "versionName":  "1.1.16",
+                    "downloadUrl":  "https://github.com/pirrimori/acid/releases/download/JoinAceKMP/JoinAce-1.1.16-windows.msi",
+                    "sha256":  "707e89a00ad38e19f00c42d2c596ed4f6a0d90efccc946a30eb93d5858610505",
+                    "size":  340697360,
+                    "mandatory":  false,
+                    "notes":  "Actualizaciones más claras: busca versiones desde Ajustes \u003e Versión, ves cada paso de la descarga y, si instalas más tarde, la descarga se conserva. Además: grabaciones y MultiView más estables al salir de la app, guía y búsqueda más rápidas, mensajes de error más claros y una sola ventana de JoinAce en Windows."
+                }
 }
