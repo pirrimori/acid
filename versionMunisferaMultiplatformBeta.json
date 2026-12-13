@@ -1,51 +1,51 @@
 {
     "mobile":  {
                    "product":  "MunisferaMultiplatformBeta",
-                   "versionCode":  17,
-                   "versionName":  "1.5.0-beta",
-                   "downloadUrl":  "https://github.com/pirrimori/acid/releases/download/Munisfera-Multiplatform/Munisfera-1.5.0-beta-android.apk",
-                   "sha256":  "df121f8b1180d8a1a84d5c714e6badd45762ff2c453c33aeae3e6a1f941ed73c",
+                   "versionCode":  18,
+                   "versionName":  "1.6.0-beta",
+                   "downloadUrl":  "https://github.com/pirrimori/acid/releases/download/Munisfera-Multiplatform/Munisfera-1.6.0-beta-android.apk",
+                   "sha256":  "48e8dba9ac6c0cea161741456ab3aba13a5b3801caa5568cbcdc28df3de90b24",
                    "size":  33274384,
                    "mandatory":  false,
                    "minVersionCode":  0,
-                   "notes":  "Visitantes sin cuenta (Descubre), mapa de Explora en Web y Windows, selector único de modo, navegación por roles segura, envío de documentación desde la Web, tablas adaptadas a móvil y correcciones de estabilidad.",
-                   "signature":  "OWJ7fQ8DrFxRkgId/LmnaWU1yGhUMO0AMCwHJd5X8lRHQVJcLZjrZ/o7GLapSrPg6rioEoBZcwEKB+cwgzJNfg=="
+                   "notes":  "Asistente más preciso y seguro con negocios y terceros, Web sin cuadros en lugar de iconos, cargas canceladas sin datos viejos y avisos de carga parcial.",
+                   "signature":  "wA+dePStkeF9EKd6qOI1iA+BSqCAAlB0PCF0jDDz4PQt17qwEnngFtFtxoR49ViVNrOgmcL8DrV56tx9jegDOg=="
                },
     "desktop":  {
                     "product":  "MunisferaMultiplatformBeta",
-                    "versionCode":  17,
-                    "versionName":  "1.5.0-beta",
-                    "downloadUrl":  "https://github.com/pirrimori/acid/releases/download/Munisfera-Multiplatform/Munisfera-1.5.0-beta-windows-x64.msi",
-                    "sha256":  "f50d36ac495a73be6479326065dc01f1e7076d738e320ecf9bef0b0036a6b136",
-                    "size":  257085440,
+                    "versionCode":  18,
+                    "versionName":  "1.6.0-beta",
+                    "downloadUrl":  "https://github.com/pirrimori/acid/releases/download/Munisfera-Multiplatform/Munisfera-1.6.0-beta-windows-x64.msi",
+                    "sha256":  "7adffc5ded3e7540a80c2516718735d2e4bd1b6590f0656732be915d7f934638",
+                    "size":  257093632,
                     "mandatory":  false,
                     "minVersionCode":  0,
-                    "notes":  "Visitantes sin cuenta (Descubre), mapa de Explora en Web y Windows, selector único de modo, navegación por roles segura, envío de documentación desde la Web, tablas adaptadas a móvil y correcciones de estabilidad.",
-                    "signature":  "aV7xxCvkdqLHxjSzw+c69xuhGqhELV/+IcamNhje4t6hkzhL6DfU+qZz36KXf4PwzUv+fdF/ARNbb+EM8tjRaA=="
+                    "notes":  "Asistente más preciso y seguro con negocios y terceros, Web sin cuadros en lugar de iconos, cargas canceladas sin datos viejos y avisos de carga parcial.",
+                    "signature":  "L+TTGGqeTxf81ToFIY3QxFxxacYBMtXk1IAi6gJ16eoJ17dO7sFFmgfCwAA9OeujKWA1+vua9K5fogYs0OdDlA=="
                 },
     "googlePlay":  {
                        "product":  "MunisferaMultiplatformBeta",
-                       "versionCode":  17,
-                       "versionName":  "1.5.0-beta",
-                       "downloadUrl":  "https://github.com/pirrimori/acid/releases/download/Munisfera-Multiplatform/Munisfera-1.5.0-beta.aab",
-                       "sha256":  "39cbc55391afcaa308ffd95e78740ec758da12f229fec24ef6d55953aa369a76",
-                       "size":  34347749,
+                       "versionCode":  18,
+                       "versionName":  "1.6.0-beta",
+                       "downloadUrl":  "https://github.com/pirrimori/acid/releases/download/Munisfera-Multiplatform/Munisfera-1.6.0-beta.aab",
+                       "sha256":  "dbe1ba45e2632d9ae7ac6c607f68ad19eecbef6180a63313768329a571b63e1a",
+                       "size":  34359932,
                        "mandatory":  false,
                        "minVersionCode":  0,
-                       "notes":  "Visitantes sin cuenta (Descubre), mapa de Explora en Web y Windows, selector único de modo, navegación por roles segura, envío de documentación desde la Web, tablas adaptadas a móvil y correcciones de estabilidad.",
-                       "signature":  "xNivWRDOcUf/IBMZoHkeA3CEuMFZs8Oh5AIMnojnwkkPOFiE56UAgjv+j8HKJ3eJQx+OEIj6J6FDckmAMC3q2w=="
+                       "notes":  "Asistente más preciso y seguro con negocios y terceros, Web sin cuadros en lugar de iconos, cargas canceladas sin datos viejos y avisos de carga parcial.",
+                       "signature":  "+L2sotNuTgBr47iko8sy98miTmetC3VKPBruFk1ms9Oj8qrHynP5XfhJr4I7ylRuFhZR8e4SdaBiwpErfXgb9A=="
                    },
     "web":  {
                 "product":  "MunisferaMultiplatformBeta",
-                "versionCode":  17,
-                "versionName":  "1.5.0-beta",
-                "downloadUrl":  "https://github.com/pirrimori/acid/releases/download/Munisfera-Multiplatform/Munisfera-1.5.0-beta-cloudflare-pages.zip",
-                "sha256":  "80727dc2618543fad0ad45b496394eacfa859100cacd9bf0ab92bda972777823",
-                "size":  9126933,
+                "versionCode":  18,
+                "versionName":  "1.6.0-beta",
+                "downloadUrl":  "https://github.com/pirrimori/acid/releases/download/Munisfera-Multiplatform/Munisfera-1.6.0-beta-cloudflare-pages.zip",
+                "sha256":  "5605309440a6d964780e67de6886bf440ffdefb96bd5ea5d79b364389ac0fb17",
+                "size":  9129940,
                 "mandatory":  false,
                 "minVersionCode":  0,
-                "notes":  "Visitantes sin cuenta (Descubre), mapa de Explora en Web y Windows, selector único de modo, navegación por roles segura, envío de documentación desde la Web, tablas adaptadas a móvil y correcciones de estabilidad.",
-                "signature":  "ihFe9AuSKunLPb1XggImkE0mLu5oFFQTUgUUhVndhq9np8P0wo8JvMJNgpqseZwKIqrduYqh/8e3jjMXVVn2FA=="
+                "notes":  "Asistente más preciso y seguro con negocios y terceros, Web sin cuadros en lugar de iconos, cargas canceladas sin datos viejos y avisos de carga parcial.",
+                "signature":  "/BqBcMEGfWKnsK3vni3C2CaRC0/YLRYOoe0gC5C8QCktCo1ptQb9PZevgdSf+6inIi6K7pu+eQNlauvVFitsnQ=="
             },
     "stores":  {
                    "googlePlay":  null,
