@@ -1,27 +1,27 @@
 {
     "mobile":  {
-                   "versionCode":  10117,
-                   "versionName":  "1.1.17",
-                   "downloadUrl":  "https://github.com/pirrimori/acid/releases/download/JoinAceKMP/JoinAce-1.1.17-mobile-tablet-release.apk",
-                   "size":  23148459,
+                   "versionCode":  10118,
+                   "versionName":  "1.1.18",
+                   "downloadUrl":  "https://github.com/pirrimori/acid/releases/download/JoinAceKMP/JoinAce-1.1.18-mobile-tablet-release.apk",
+                   "size":  23164843,
                    "mandatory":  false,
-                   "notes":  "Logo oficial de JoinAce en toda la app. En móvil y tablet, el reproductor reducido puede ser una ventana flotante: mantenla pulsada para moverla donde quieras y recordará su sitio (Ajustes \u003e Reproducción \u003e Reproductor reducido). Botones del flotante más cómodos. En Windows, la ventana flotante recuerda su posición y tamaño. «Canal anterior» sigue funcionando después de cerrar JoinAce."
+                   "notes":  "Control parental más seguro: el PIN para administrar ya no deja ver lo protegido, lo que tu proveedor pase a una categoría para adultos desaparece también de favoritos y recientes, y en Android TV se puede llegar a Listas con el PIN. En móvil y tablet, la ventana flotante se agranda o se reduce con dos dedos o con el tirador de la esquina. Más estabilidad: en Android el vídeo ya no se queda congelado tras algunos cambios de pantalla y MultiView ya no abre conexiones de más al salir."
                },
     "tv":  {
-               "versionCode":  10117,
-               "versionName":  "1.1.17",
-               "downloadUrl":  "https://github.com/pirrimori/acid/releases/download/JoinAceKMP/JoinAce-1.1.17-tv-release.apk",
-               "size":  23148459,
+               "versionCode":  10118,
+               "versionName":  "1.1.18",
+               "downloadUrl":  "https://github.com/pirrimori/acid/releases/download/JoinAceKMP/JoinAce-1.1.18-tv-release.apk",
+               "size":  23164843,
                "mandatory":  false,
-               "notes":  "Logo oficial de JoinAce en toda la app. En móvil y tablet, el reproductor reducido puede ser una ventana flotante: mantenla pulsada para moverla donde quieras y recordará su sitio (Ajustes \u003e Reproducción \u003e Reproductor reducido). Botones del flotante más cómodos. En Windows, la ventana flotante recuerda su posición y tamaño. «Canal anterior» sigue funcionando después de cerrar JoinAce."
+               "notes":  "Control parental más seguro: el PIN para administrar ya no deja ver lo protegido, lo que tu proveedor pase a una categoría para adultos desaparece también de favoritos y recientes, y en Android TV se puede llegar a Listas con el PIN. En móvil y tablet, la ventana flotante se agranda o se reduce con dos dedos o con el tirador de la esquina. Más estabilidad: en Android el vídeo ya no se queda congelado tras algunos cambios de pantalla y MultiView ya no abre conexiones de más al salir."
            },
     "desktop":  {
-                    "versionCode":  10117,
-                    "versionName":  "1.1.17",
-                    "downloadUrl":  "https://github.com/pirrimori/acid/releases/download/JoinAceKMP/JoinAce-1.1.17-windows.msi",
-                    "sha256":  "40cbb124f38126cba7a9e62e5031a1f3b2e216528320d42222b88d69ec095970",
-                    "size":  340824336,
+                    "versionCode":  10118,
+                    "versionName":  "1.1.18",
+                    "downloadUrl":  "https://github.com/pirrimori/acid/releases/download/JoinAceKMP/JoinAce-1.1.18-windows.msi",
+                    "sha256":  "0ea03a7060c1f49e2b6f5cf73a189607a761382604614142709f40fb0745248d",
+                    "size":  340889872,
                     "mandatory":  false,
-                    "notes":  "Logo oficial de JoinAce en toda la app. En móvil y tablet, el reproductor reducido puede ser una ventana flotante: mantenla pulsada para moverla donde quieras y recordará su sitio (Ajustes \u003e Reproducción \u003e Reproductor reducido). Botones del flotante más cómodos. En Windows, la ventana flotante recuerda su posición y tamaño. «Canal anterior» sigue funcionando después de cerrar JoinAce."
+                    "notes":  "Control parental más seguro: el PIN para administrar ya no deja ver lo protegido, lo que tu proveedor pase a una categoría para adultos desaparece también de favoritos y recientes, y en Android TV se puede llegar a Listas con el PIN. En móvil y tablet, la ventana flotante se agranda o se reduce con dos dedos o con el tirador de la esquina. Más estabilidad: en Android el vídeo ya no se queda congelado tras algunos cambios de pantalla y MultiView ya no abre conexiones de más al salir."
                 }
 }
