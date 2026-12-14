@@ -1,27 +1,27 @@
 {
     "mobile":  {
-                   "versionCode":  10118,
-                   "versionName":  "1.1.18",
-                   "downloadUrl":  "https://github.com/pirrimori/acid/releases/download/JoinAceKMP/JoinAce-1.1.18-mobile-tablet-release.apk",
-                   "size":  23164843,
+                   "versionCode":  10119,
+                   "versionName":  "1.1.19",
+                   "downloadUrl":  "https://github.com/pirrimori/acid/releases/download/JoinAceKMP/JoinAce-1.1.19-mobile-tablet-release.apk",
+                   "size":  23132075,
                    "mandatory":  false,
-                   "notes":  "Control parental más seguro: el PIN para administrar ya no deja ver lo protegido, lo que tu proveedor pase a una categoría para adultos desaparece también de favoritos y recientes, y en Android TV se puede llegar a Listas con el PIN. En móvil y tablet, la ventana flotante se agranda o se reduce con dos dedos o con el tirador de la esquina. Más estabilidad: en Android el vídeo ya no se queda congelado tras algunos cambios de pantalla y MultiView ya no abre conexiones de más al salir."
+                   "notes":  "Control parental corregido: ocultar un grupo o el contenido para adultos lo quita al momento de Directo, Guía TV, Inicio, Favoritos, Recientes y la búsqueda en todos los perfiles (los grupos Adults, XXX, +18… con todos sus canales). En móvil y tablet se retira la ventana flotante interna: dentro de JoinAce el vídeo va en Directo o en la barra inferior, y al salir de la app sigue en el PiP de Android, que puedes mover y redimensionar."
                },
     "tv":  {
-               "versionCode":  10118,
-               "versionName":  "1.1.18",
-               "downloadUrl":  "https://github.com/pirrimori/acid/releases/download/JoinAceKMP/JoinAce-1.1.18-tv-release.apk",
-               "size":  23164843,
+               "versionCode":  10119,
+               "versionName":  "1.1.19",
+               "downloadUrl":  "https://github.com/pirrimori/acid/releases/download/JoinAceKMP/JoinAce-1.1.19-tv-release.apk",
+               "size":  23132075,
                "mandatory":  false,
-               "notes":  "Control parental más seguro: el PIN para administrar ya no deja ver lo protegido, lo que tu proveedor pase a una categoría para adultos desaparece también de favoritos y recientes, y en Android TV se puede llegar a Listas con el PIN. En móvil y tablet, la ventana flotante se agranda o se reduce con dos dedos o con el tirador de la esquina. Más estabilidad: en Android el vídeo ya no se queda congelado tras algunos cambios de pantalla y MultiView ya no abre conexiones de más al salir."
+               "notes":  "Control parental corregido: ocultar un grupo o el contenido para adultos lo quita al momento de Directo, Guía TV, Inicio, Favoritos, Recientes y la búsqueda en todos los perfiles (los grupos Adults, XXX, +18… con todos sus canales). En móvil y tablet se retira la ventana flotante interna: dentro de JoinAce el vídeo va en Directo o en la barra inferior, y al salir de la app sigue en el PiP de Android, que puedes mover y redimensionar."
            },
     "desktop":  {
-                    "versionCode":  10118,
-                    "versionName":  "1.1.18",
-                    "downloadUrl":  "https://github.com/pirrimori/acid/releases/download/JoinAceKMP/JoinAce-1.1.18-windows.msi",
-                    "sha256":  "0ea03a7060c1f49e2b6f5cf73a189607a761382604614142709f40fb0745248d",
-                    "size":  340889872,
+                    "versionCode":  10119,
+                    "versionName":  "1.1.19",
+                    "downloadUrl":  "https://github.com/pirrimori/acid/releases/download/JoinAceKMP/JoinAce-1.1.19-windows.msi",
+                    "sha256":  "eb4c1c955c1132edb5017bf47f668bbd5ae887e893d67c92eb6e55e05396b79d",
+                    "size":  340816144,
                     "mandatory":  false,
-                    "notes":  "Control parental más seguro: el PIN para administrar ya no deja ver lo protegido, lo que tu proveedor pase a una categoría para adultos desaparece también de favoritos y recientes, y en Android TV se puede llegar a Listas con el PIN. En móvil y tablet, la ventana flotante se agranda o se reduce con dos dedos o con el tirador de la esquina. Más estabilidad: en Android el vídeo ya no se queda congelado tras algunos cambios de pantalla y MultiView ya no abre conexiones de más al salir."
+                    "notes":  "Control parental corregido: ocultar un grupo o el contenido para adultos lo quita al momento de Directo, Guía TV, Inicio, Favoritos, Recientes y la búsqueda en todos los perfiles (los grupos Adults, XXX, +18… con todos sus canales). En móvil y tablet se retira la ventana flotante interna: dentro de JoinAce el vídeo va en Directo o en la barra inferior, y al salir de la app sigue en el PiP de Android, que puedes mover y redimensionar."
                 }
 }
