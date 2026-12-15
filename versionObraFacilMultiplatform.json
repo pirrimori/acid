@@ -1,22 +1,22 @@
 {
     "mobile": {
-        "versionCode": 10109,
-        "versionName": "1.1.9",
-        "downloadUrl": "https://github.com/pirrimori/acid/releases/download/ObraFacil-Multiplatform/ObraFacil-Multiplatform-1.1.9-android-release.apk",
-        "sha256": "55916f028cfdcdd7f10ce8c598c42682b9053f9e2c7d1fe0b008a2dc25d6ad61",
-        "size": 27558450,
+        "versionCode": 10110,
+        "versionName": "1.1.10",
+        "downloadUrl": "https://github.com/pirrimori/acid/releases/download/ObraFacil-Multiplatform/ObraFacil-Multiplatform-1.1.10-android-release.apk",
+        "sha256": "50a72ec8ab209cb5f6381c3a8a57d1e7d4cb2edcf782d626819255d76e69678f",
+        "size": 46460410,
         "mandatory": false,
-        "notes": "ObraFácil 1.1.9: reconexión con el ordenador al cambiar entre wifi y datos y al cambiar su dirección, sin volver a emparejar, y aviso si el ordenador usa Tailscale y este teléfono no; sincronización sin bloqueos ni falsos «Sincronizado» (fotos, versiones y clientes se conservan); la IA ya no inventa mediciones (cada cantidad con su origen comprobado, o como estimación o pendiente) y avisa cuando una partida está en un capítulo que no le corresponde, con «Mover» o «Dejar aquí».",
-        "signature": "q3K3+dm5QoH9QjYm6Gb3azAI4Bby+Eu/EvDLf7azQ/HUV/YGdsq0g7sdDq4YwrRFI81Bff1GDKYfB18MNNLH+g=="
+        "notes": "ObraFácil 1.1.10: ver, compartir y descargar el PDF de cada presupuesto y factura, elegir carpeta y «Descargar los que faltan» sin repetir; filtros por año y mes; «Desde documentos» lee fotos, PDF escaneados, Word y Excel con OCR propio sin conexión (las cifras leídas por OCR quedan para comprobar). Los iconos dicen qué hacen con una pulsación larga.",
+        "signature": "zIio9+DwPgsMLSNwGmOSKnGFtHl3/Eoc2bY1e1fF0Rd6rfFa8RiCsVMocdgT1LE/k2+4EahnauxlDaF+YJR/jg=="
     },
     "desktop": {
-        "versionCode": 10109,
-        "versionName": "1.1.9",
-        "downloadUrl": "https://github.com/pirrimori/acid/releases/download/ObraFacil-Multiplatform/ObraFacil-Multiplatform-1.1.9-windows.msi",
-        "sha256": "010ca9d9d8f89252343319912609e0c54484f316cedb141e0e3686009b5b3d35",
-        "size": 254464000,
+        "versionCode": 10110,
+        "versionName": "1.1.10",
+        "downloadUrl": "https://github.com/pirrimori/acid/releases/download/ObraFacil-Multiplatform/ObraFacil-Multiplatform-1.1.10-windows.msi",
+        "sha256": "9e3d8cf9601d975d903b96e1ddbcf5dd3ab5b0b4883b32081b2446982f029a72",
+        "size": 270921728,
         "mandatory": false,
-        "notes": "ObraFácil 1.1.9: conexión con el teléfono más fiable (el ordenador anuncia sus direcciones y el teléfono las aprende sin volver a emparejar; aviso claro si falta Tailscale o la red es pública, y regla del cortafuegos para Tailscale); sincronización sin bloqueos ni falsos «Sincronizado» (fotos, versiones y clientes homónimos se conservan, y un conflicto se puede dejar solo en este equipo); búsquedas y bancos más rápidos e importar un presupuesto compartido unas diez veces más rápido; la IA ya no inventa mediciones: cada cantidad dice si sale del documento (página y cita comprobadas), de un cálculo o de lo que usted ha escrito, y si no queda como estimación o pendiente; la cantidad de un presupuesto con precios ya no se confunde con el precio; aviso cuando una partida está en un capítulo que no le corresponde, con «Mover» o «Dejar aquí».",
-        "signature": "73Z2Tc2+294g4EK3VSWx2MeCj2PO6FiH4+PWTXD9ZtxnT4DDNJrfLOmmE5FTGzuVCcQMhgmDP4eMeZVT9td3+Q=="
+        "notes": "ObraFácil 1.1.10: PDF de presupuestos y facturas en sus carpetas (Ajustes → Aplicación), ordenados por año y mes, uno por documento y revisión; el enviado o aceptado y la factura emitida quedan congelados. En los listados, Abrir PDF, Compartir PDF y Eliminar en cada fila, y filtros por año y mes. «Desde documentos» lee PDF escaneados, Word, Excel e imágenes con OCR propio sin conexión (las cifras leídas por OCR quedan para comprobar), con progreso por fases y «Cancelar». «Guardar PDF» y «Compartir» en el presupuesto; para cambiar uno enviado, «Crear revisión». Al actualizar ya no se copia la base entera si no hace falta.",
+        "signature": "wOUMplwAqnNVpnlXFGAq4Bitx///Q/ktgqIwFpT+y1+NS86mm5Zv2SpdusylfucLnIliMX7EVBJariFUKUVW8A=="
     }
 }
