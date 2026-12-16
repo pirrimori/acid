@@ -1,22 +1,22 @@
 {
     "mobile": {
-        "versionCode": 10113,
-        "versionName": "1.1.13",
-        "downloadUrl": "https://github.com/pirrimori/acid/releases/download/ObraFacil-Multiplatform/ObraFacil-Multiplatform-1.1.13-android-release.apk",
-        "sha256": "4052ea12bf121484093f016b9a6ffbb243743c1b9ad1e700cd03459b7f38235b",
-        "size": 46503406,
+        "versionCode": 10114,
+        "versionName": "1.1.14",
+        "downloadUrl": "https://github.com/pirrimori/acid/releases/download/ObraFacil-Multiplatform/ObraFacil-Multiplatform-1.1.14-android-release.apk",
+        "sha256": "28d0816d4b285a4e7132074791c86b8745060ef2bbb3736061987d26a11048c0",
+        "size": 46584486,
         "mandatory": false,
-        "notes": "ObraFácil 1.1.13: conexión fiable por Tailscale fuera de casa (antes cada conexión podía esperar una consulta de DNS de varios segundos y la dirección de Tailscale se daba por perdida). Si no conecta, Sincronización explica el motivo de cada dirección.",
-        "signature": "cy8yUM2EOmoaVtZRETnygQZC1sQ/T3sFt0PKN0tA0IKPs8gy5ykU0qRWte3hKJsyYTWfiVUTDmG9j3wOkugLGQ=="
+        "notes": "ObraFácil 1.1.14: certificaciones de obra, cobros parciales y anticipos, descuento comercial, «Economía de la obra» y estadísticas ampliadas; zoom del visor de PDF sin saltos.",
+        "signature": "c169hmHktRe9hCakAmtyBvL90AMYk76kaXlP/sQcyCWFGARcdy/BhirkyC8C6V3HBWS7Gh0a5kXtrPdao/x0tw=="
     },
     "desktop": {
-        "versionCode": 10113,
-        "versionName": "1.1.13",
-        "downloadUrl": "https://github.com/pirrimori/acid/releases/download/ObraFacil-Multiplatform/ObraFacil-Multiplatform-1.1.13-windows.msi",
-        "sha256": "a9ec6613c9108fdd11eb52f26db6da09f3ea433706a5a3d609d1e361886df90b",
-        "size": 271126528,
+        "versionCode": 10114,
+        "versionName": "1.1.14",
+        "downloadUrl": "https://github.com/pirrimori/acid/releases/download/ObraFacil-Multiplatform/ObraFacil-Multiplatform-1.1.14-windows.msi",
+        "sha256": "5f60bacb143bd12a6337e76bd8a1da75a4e2cb2dcec70dff95f83b4f43e4b53e",
+        "size": 271470592,
         "mandatory": false,
-        "notes": "ObraFácil 1.1.13: conexión fiable de los teléfonos por Tailscale. Al instalar se quitan las reglas del cortafuegos de Windows que bloqueaban a ObraFácil en la red de Tailscale, y Sincronización avisa si algo del cortafuegos lo impide.",
-        "signature": "ZMFYtpUhmE/UFjkUSgwGUQkmp3MKhNpXWwRz6hCHTOO5NBXzYVxBw8PIY21bTRSMYpW1EQHorWS8t1rf/bmwkQ=="
+        "notes": "ObraFácil 1.1.14: certificaciones de obra desde los presupuestos aceptados, cobros parciales y anticipos, descuento comercial en facturas, «Economía de la obra», estadísticas ampliadas, PDF por emisor y estimación de precios por IA corregida.",
+        "signature": "qCViyAyovZWrH7Zr3A2qdLHSAg8/JN/B9ZpqaPrzomL9gpR7QNym0/pK00Oedmo52c8+DAPkpvFphcR5eWprQA=="
     }
 }
