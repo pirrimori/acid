@@ -1,22 +1,22 @@
 {
     "mobile": {
-        "versionCode": 10112,
-        "versionName": "1.1.12",
-        "downloadUrl": "https://github.com/pirrimori/acid/releases/download/ObraFacil-Multiplatform/ObraFacil-Multiplatform-1.1.12-android-release.apk",
-        "sha256": "03a09018aad4286b67186a4f766510f6942b6da69faede0e40e8f79c9688412c",
-        "size": 46500338,
+        "versionCode": 10113,
+        "versionName": "1.1.13",
+        "downloadUrl": "https://github.com/pirrimori/acid/releases/download/ObraFacil-Multiplatform/ObraFacil-Multiplatform-1.1.13-android-release.apk",
+        "sha256": "4052ea12bf121484093f016b9a6ffbb243743c1b9ad1e700cd03459b7f38235b",
+        "size": 46503406,
         "mandatory": false,
-        "notes": "ObraFácil 1.1.12: visor de PDF con zoom de dos dedos y un solo desplazamiento; Presupuestos y Facturas se desplazan enteros y los filtros de año, mes y estado van en «Filtros»; el menú se abre deslizando desde el borde izquierdo; Clientes y Obras con Excel (exportar, compartir, importar con vista previa y plantilla).",
-        "signature": "qpaREWIQggOTUD7I3zd/CPU0s4phgZJgIU68KCzDV4yuETTpRD/vg100yx3UqepXP5LzuNRhE1RVS0fXcZS6SA=="
+        "notes": "ObraFácil 1.1.13: conexión fiable por Tailscale fuera de casa (antes cada conexión podía esperar una consulta de DNS de varios segundos y la dirección de Tailscale se daba por perdida). Si no conecta, Sincronización explica el motivo de cada dirección.",
+        "signature": "cy8yUM2EOmoaVtZRETnygQZC1sQ/T3sFt0PKN0tA0IKPs8gy5ykU0qRWte3hKJsyYTWfiVUTDmG9j3wOkugLGQ=="
     },
     "desktop": {
-        "versionCode": 10112,
-        "versionName": "1.1.12",
-        "downloadUrl": "https://github.com/pirrimori/acid/releases/download/ObraFacil-Multiplatform/ObraFacil-Multiplatform-1.1.12-windows.msi",
-        "sha256": "313df2b502a0a16b4cc5898f3aa6e740a2b010efb818edf582073ef3ed9e050b",
-        "size": 271106048,
+        "versionCode": 10113,
+        "versionName": "1.1.13",
+        "downloadUrl": "https://github.com/pirrimori/acid/releases/download/ObraFacil-Multiplatform/ObraFacil-Multiplatform-1.1.13-windows.msi",
+        "sha256": "a9ec6613c9108fdd11eb52f26db6da09f3ea433706a5a3d609d1e361886df90b",
+        "size": 271126528,
         "mandatory": false,
-        "notes": "ObraFácil 1.1.12: Clientes y Obras se pueden exportar a Excel e importar desde Excel (con plantilla, vista previa, detección de duplicados por NIF/CIF y obras asociadas a su cliente); lo importado se sincroniza con el teléfono como siempre. El visor de PDF se cierra con la X de arriba.",
-        "signature": "LPdtZDEYsrQajh0JgBx4z74g8K+ZBcBoQKdNK5byiwBdoEZhSQNhEZRhX1Hxx0IwXs9lyAGeGmS0oRfnANZDLA=="
+        "notes": "ObraFácil 1.1.13: conexión fiable de los teléfonos por Tailscale. Al instalar se quitan las reglas del cortafuegos de Windows que bloqueaban a ObraFácil en la red de Tailscale, y Sincronización avisa si algo del cortafuegos lo impide.",
+        "signature": "ZMFYtpUhmE/UFjkUSgwGUQkmp3MKhNpXWwRz6hCHTOO5NBXzYVxBw8PIY21bTRSMYpW1EQHorWS8t1rf/bmwkQ=="
     }
 }
