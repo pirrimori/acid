@@ -1,22 +1,22 @@
 {
     "mobile": {
-        "versionCode": 10111,
-        "versionName": "1.1.11",
-        "downloadUrl": "https://github.com/pirrimori/acid/releases/download/ObraFacil-Multiplatform/ObraFacil-Multiplatform-1.1.11-android-release.apk",
-        "sha256": "3aec4fe9d7443a932f8644f495eedbd8b4967e26dcf28a638cfb9b297bc7ce12",
-        "size": 46466194,
+        "versionCode": 10112,
+        "versionName": "1.1.12",
+        "downloadUrl": "https://github.com/pirrimori/acid/releases/download/ObraFacil-Multiplatform/ObraFacil-Multiplatform-1.1.12-android-release.apk",
+        "sha256": "03a09018aad4286b67186a4f766510f6942b6da69faede0e40e8f79c9688412c",
+        "size": 46500338,
         "mandatory": false,
-        "notes": "ObraFácil 1.1.11: más estable. El aviso de actualización instalada sale una sola vez; sin conflictos artificiales con el ordenador. Si el PDF original de un documento aún no está en el teléfono, su botón lo avisa («Actualización disponible») y lo descarga al pulsarlo, sin crear otro.",
-        "signature": "nKnuTTvAXIyjl+fF69N9lz9PMQXtBIXi2CCuki9QsZ48U292hzJ+dI4SpqBSo/E4Ic6bK3b0FF+cCb0BRyMRFA=="
+        "notes": "ObraFácil 1.1.12: visor de PDF con zoom de dos dedos y un solo desplazamiento; Presupuestos y Facturas se desplazan enteros y los filtros de año, mes y estado van en «Filtros»; el menú se abre deslizando desde el borde izquierdo; Clientes y Obras con Excel (exportar, compartir, importar con vista previa y plantilla).",
+        "signature": "qpaREWIQggOTUD7I3zd/CPU0s4phgZJgIU68KCzDV4yuETTpRD/vg100yx3UqepXP5LzuNRhE1RVS0fXcZS6SA=="
     },
     "desktop": {
-        "versionCode": 10111,
-        "versionName": "1.1.11",
-        "downloadUrl": "https://github.com/pirrimori/acid/releases/download/ObraFacil-Multiplatform/ObraFacil-Multiplatform-1.1.11-windows.msi",
-        "sha256": "1aafd1ff3e205290e63b11f64fa38d7ed3d835f4bb3a59a1f63ed7b618daca2c",
-        "size": 270954496,
+        "versionCode": 10112,
+        "versionName": "1.1.12",
+        "downloadUrl": "https://github.com/pirrimori/acid/releases/download/ObraFacil-Multiplatform/ObraFacil-Multiplatform-1.1.12-windows.msi",
+        "sha256": "313df2b502a0a16b4cc5898f3aa6e740a2b010efb818edf582073ef3ed9e050b",
+        "size": 271106048,
         "mandatory": false,
-        "notes": "ObraFácil 1.1.11: más estable. El aviso de actualización instalada sale una sola vez; sin conflictos artificiales con el teléfono (versiones de presupuestos, historial, PDF originales); la sincronización es silenciosa cuando todo va bien y solo envía lo que ha cambiado. El PDF original de cada documento entregado se guarda una sola vez y llega al teléfono cuando lo pide.",
-        "signature": "R3iu8rLrzF63WLgS4VKJ/+RGkhaWUXjwM43ujxJ10qm8oauf2qj7SouGHJaOlhFwUKsElxIv2VQMw9AqpgLl7A=="
+        "notes": "ObraFácil 1.1.12: Clientes y Obras se pueden exportar a Excel e importar desde Excel (con plantilla, vista previa, detección de duplicados por NIF/CIF y obras asociadas a su cliente); lo importado se sincroniza con el teléfono como siempre. El visor de PDF se cierra con la X de arriba.",
+        "signature": "LPdtZDEYsrQajh0JgBx4z74g8K+ZBcBoQKdNK5byiwBdoEZhSQNhEZRhX1Hxx0IwXs9lyAGeGmS0oRfnANZDLA=="
     }
 }
