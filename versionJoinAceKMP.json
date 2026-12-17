@@ -1,27 +1,27 @@
 {
     "mobile":  {
-                   "versionCode":  10120,
-                   "versionName":  "1.1.20",
-                   "downloadUrl":  "https://github.com/pirrimori/acid/releases/download/JoinAceKMP/JoinAce-1.1.20-mobile-tablet-release.apk",
-                   "size":  23164847,
+                   "versionCode":  10121,
+                   "versionName":  "1.1.21",
+                   "downloadUrl":  "https://github.com/pirrimori/acid/releases/download/JoinAceKMP/JoinAce-1.1.21-mobile-tablet-release.apk",
+                   "size":  23328755,
                    "mandatory":  false,
-                   "notes":  "Información técnica más completa en el reproductor (audio, bitrate medido, conexión, reconexiones). Temporizador de apagado en Más opciones del reproductor. Búsqueda sin acentos ni mayúsculas. Nuevas opciones en Ajustes → Reproducción, desactivadas por defecto: empezar con el último canal y siguiente episodio automático."
+                   "notes":  "Recordatorios de la Guía TV (al empezar o hasta 30 min antes) y Novedades del proveedor. Inicio personalizable, tamaño de texto y modo de bajo consumo. Filtrar y ordenar en Películas y Series. Diagnóstico y actualización programada de cada lista. Listas y guías grandes más rápidas y con menos memoria. Las grabaciones aguantan cortes de red y avisan si necesitan JoinAce abierta. En Android, un directo ya no se queda cargando para siempre tras un corte del servidor."
                },
     "tv":  {
-               "versionCode":  10120,
-               "versionName":  "1.1.20",
-               "downloadUrl":  "https://github.com/pirrimori/acid/releases/download/JoinAceKMP/JoinAce-1.1.20-tv-release.apk",
-               "size":  23164847,
+               "versionCode":  10121,
+               "versionName":  "1.1.21",
+               "downloadUrl":  "https://github.com/pirrimori/acid/releases/download/JoinAceKMP/JoinAce-1.1.21-tv-release.apk",
+               "size":  23328751,
                "mandatory":  false,
-               "notes":  "Información técnica más completa en el reproductor (audio, bitrate medido, conexión, reconexiones). Temporizador de apagado en Más opciones del reproductor. Búsqueda sin acentos ni mayúsculas. Nuevas opciones en Ajustes → Reproducción, desactivadas por defecto: empezar con el último canal y siguiente episodio automático."
+               "notes":  "Recordatorios de la Guía TV (al empezar o hasta 30 min antes) y Novedades del proveedor. Inicio personalizable, tamaño de texto y modo de bajo consumo. Filtrar y ordenar en Películas y Series. Diagnóstico y actualización programada de cada lista. Listas y guías grandes más rápidas y con menos memoria. Las grabaciones aguantan cortes de red y avisan si necesitan JoinAce abierta. En Android, un directo ya no se queda cargando para siempre tras un corte del servidor."
            },
     "desktop":  {
-                    "versionCode":  10120,
-                    "versionName":  "1.1.20",
-                    "downloadUrl":  "https://github.com/pirrimori/acid/releases/download/JoinAceKMP/JoinAce-1.1.20-windows.msi",
-                    "sha256":  "006d1dbfcdbaec293d3e41fdd2c5f75d4310dcd898a91f93206ab23e32902394",
-                    "size":  340877584,
+                    "versionCode":  10121,
+                    "versionName":  "1.1.21",
+                    "downloadUrl":  "https://github.com/pirrimori/acid/releases/download/JoinAceKMP/JoinAce-1.1.21-windows.msi",
+                    "sha256":  "9b55d1d2bcb8fb770a58f1bc8fb1d8af408b2c2879fa4ba1942145e235c2e1f7",
+                    "size":  341356816,
                     "mandatory":  false,
-                    "notes":  "Información técnica más completa en el reproductor (audio, bitrate medido, conexión, reconexiones). Temporizador de apagado en Más opciones del reproductor. Búsqueda sin acentos ni mayúsculas. Nuevas opciones en Ajustes → Reproducción, desactivadas por defecto: empezar con el último canal y siguiente episodio automático."
+                    "notes":  "Recordatorios de la Guía TV (al empezar o hasta 30 min antes) y Novedades del proveedor. Inicio personalizable, tamaño de texto y modo de bajo consumo. Filtrar y ordenar en Películas y Series. Diagnóstico y actualización programada de cada lista. Listas y guías grandes más rápidas y con menos memoria. Las grabaciones aguantan cortes de red y avisan si necesitan JoinAce abierta. En Android, un directo ya no se queda cargando para siempre tras un corte del servidor."
                 }
 }
