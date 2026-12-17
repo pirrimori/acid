@@ -1,27 +1,27 @@
 {
     "mobile":  {
-                   "versionCode":  10119,
-                   "versionName":  "1.1.19",
-                   "downloadUrl":  "https://github.com/pirrimori/acid/releases/download/JoinAceKMP/JoinAce-1.1.19-mobile-tablet-release.apk",
-                   "size":  23132075,
+                   "versionCode":  10120,
+                   "versionName":  "1.1.20",
+                   "downloadUrl":  "https://github.com/pirrimori/acid/releases/download/JoinAceKMP/JoinAce-1.1.20-mobile-tablet-release.apk",
+                   "size":  23164847,
                    "mandatory":  false,
-                   "notes":  "Control parental corregido: ocultar un grupo o el contenido para adultos lo quita al momento de Directo, Guía TV, Inicio, Favoritos, Recientes y la búsqueda en todos los perfiles (los grupos Adults, XXX, +18… con todos sus canales). En móvil y tablet se retira la ventana flotante interna: dentro de JoinAce el vídeo va en Directo o en la barra inferior, y al salir de la app sigue en el PiP de Android, que puedes mover y redimensionar."
+                   "notes":  "Información técnica más completa en el reproductor (audio, bitrate medido, conexión, reconexiones). Temporizador de apagado en Más opciones del reproductor. Búsqueda sin acentos ni mayúsculas. Nuevas opciones en Ajustes → Reproducción, desactivadas por defecto: empezar con el último canal y siguiente episodio automático."
                },
     "tv":  {
-               "versionCode":  10119,
-               "versionName":  "1.1.19",
-               "downloadUrl":  "https://github.com/pirrimori/acid/releases/download/JoinAceKMP/JoinAce-1.1.19-tv-release.apk",
-               "size":  23132075,
+               "versionCode":  10120,
+               "versionName":  "1.1.20",
+               "downloadUrl":  "https://github.com/pirrimori/acid/releases/download/JoinAceKMP/JoinAce-1.1.20-tv-release.apk",
+               "size":  23164847,
                "mandatory":  false,
-               "notes":  "Control parental corregido: ocultar un grupo o el contenido para adultos lo quita al momento de Directo, Guía TV, Inicio, Favoritos, Recientes y la búsqueda en todos los perfiles (los grupos Adults, XXX, +18… con todos sus canales). En móvil y tablet se retira la ventana flotante interna: dentro de JoinAce el vídeo va en Directo o en la barra inferior, y al salir de la app sigue en el PiP de Android, que puedes mover y redimensionar."
+               "notes":  "Información técnica más completa en el reproductor (audio, bitrate medido, conexión, reconexiones). Temporizador de apagado en Más opciones del reproductor. Búsqueda sin acentos ni mayúsculas. Nuevas opciones en Ajustes → Reproducción, desactivadas por defecto: empezar con el último canal y siguiente episodio automático."
            },
     "desktop":  {
-                    "versionCode":  10119,
-                    "versionName":  "1.1.19",
-                    "downloadUrl":  "https://github.com/pirrimori/acid/releases/download/JoinAceKMP/JoinAce-1.1.19-windows.msi",
-                    "sha256":  "eb4c1c955c1132edb5017bf47f668bbd5ae887e893d67c92eb6e55e05396b79d",
-                    "size":  340816144,
+                    "versionCode":  10120,
+                    "versionName":  "1.1.20",
+                    "downloadUrl":  "https://github.com/pirrimori/acid/releases/download/JoinAceKMP/JoinAce-1.1.20-windows.msi",
+                    "sha256":  "006d1dbfcdbaec293d3e41fdd2c5f75d4310dcd898a91f93206ab23e32902394",
+                    "size":  340877584,
                     "mandatory":  false,
-                    "notes":  "Control parental corregido: ocultar un grupo o el contenido para adultos lo quita al momento de Directo, Guía TV, Inicio, Favoritos, Recientes y la búsqueda en todos los perfiles (los grupos Adults, XXX, +18… con todos sus canales). En móvil y tablet se retira la ventana flotante interna: dentro de JoinAce el vídeo va en Directo o en la barra inferior, y al salir de la app sigue en el PiP de Android, que puedes mover y redimensionar."
+                    "notes":  "Información técnica más completa en el reproductor (audio, bitrate medido, conexión, reconexiones). Temporizador de apagado en Más opciones del reproductor. Búsqueda sin acentos ni mayúsculas. Nuevas opciones en Ajustes → Reproducción, desactivadas por defecto: empezar con el último canal y siguiente episodio automático."
                 }
 }
