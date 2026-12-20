@@ -1,22 +1,22 @@
 {
     "mobile": {
-        "versionCode": 10114,
-        "versionName": "1.1.14",
-        "downloadUrl": "https://github.com/pirrimori/acid/releases/download/ObraFacil-Multiplatform/ObraFacil-Multiplatform-1.1.14-android-release.apk",
-        "sha256": "28d0816d4b285a4e7132074791c86b8745060ef2bbb3736061987d26a11048c0",
-        "size": 46584486,
+        "versionCode": 10115,
+        "versionName": "1.1.15",
+        "downloadUrl": "https://github.com/pirrimori/acid/releases/download/ObraFacil-Multiplatform/ObraFacil-Multiplatform-1.1.15-android-release.apk",
+        "sha256": "b6f705b5fbd5154e95b9310236235494a296fce5c94d4251729b2475b83ec1bb",
+        "size": 46636166,
         "mandatory": false,
-        "notes": "ObraFácil 1.1.14: certificaciones de obra, cobros parciales y anticipos, descuento comercial, «Economía de la obra» y estadísticas ampliadas; zoom del visor de PDF sin saltos.",
-        "signature": "c169hmHktRe9hCakAmtyBvL90AMYk76kaXlP/sQcyCWFGARcdy/BhirkyC8C6V3HBWS7Gh0a5kXtrPdao/x0tw=="
+        "notes": "ObraFácil 1.1.15: las estimaciones de la IA las aprueba usted, panel «Listo para enviar», certificaciones con todos los descuentos, avisos de descuadre, sincronización económica reforzada y mejoras de seguridad.",
+        "signature": "DujEFaGvAvNf9PfS/clBXLhM11fqOXcUz0LBkjWWlm7GtxSn8NL9dcRKP9Rsad5GL3UT61o9Ii8oCRLO0gDYpA=="
     },
     "desktop": {
-        "versionCode": 10114,
-        "versionName": "1.1.14",
-        "downloadUrl": "https://github.com/pirrimori/acid/releases/download/ObraFacil-Multiplatform/ObraFacil-Multiplatform-1.1.14-windows.msi",
-        "sha256": "5f60bacb143bd12a6337e76bd8a1da75a4e2cb2dcec70dff95f83b4f43e4b53e",
-        "size": 271470592,
+        "versionCode": 10115,
+        "versionName": "1.1.15",
+        "downloadUrl": "https://github.com/pirrimori/acid/releases/download/ObraFacil-Multiplatform/ObraFacil-Multiplatform-1.1.15-windows.msi",
+        "sha256": "0c6cfa45b64e81be379efda206e0b6bfd8a05d88a52690141daf3e7217e4ffc6",
+        "size": 271699968,
         "mandatory": false,
-        "notes": "ObraFácil 1.1.14: certificaciones de obra desde los presupuestos aceptados, cobros parciales y anticipos, descuento comercial en facturas, «Economía de la obra», estadísticas ampliadas, PDF por emisor y estimación de precios por IA corregida.",
-        "signature": "qCViyAyovZWrH7Zr3A2qdLHSAg8/JN/B9ZpqaPrzomL9gpR7QNym0/pK00Oedmo52c8+DAPkpvFphcR5eWprQA=="
+        "notes": "ObraFácil 1.1.15: las estimaciones de la IA las aprueba usted, panel «Listo para enviar», certificaciones con todos los descuentos, control de doble facturación, avisos de descuadre, IA por lotes más fiable y mejoras de seguridad.",
+        "signature": "9mjXL6qKXSrWGiP1KYEcrjn06edqKmAWSreSoVS+cCXxsfdAE1ujIZsA1ixxRCuFxuYqe7IwM3+g5IEDis4Dcw=="
     }
 }
