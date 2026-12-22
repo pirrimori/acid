@@ -1,22 +1,22 @@
 {
     "mobile": {
-        "versionCode": 10115,
-        "versionName": "1.1.15",
-        "downloadUrl": "https://github.com/pirrimori/acid/releases/download/ObraFacil-Multiplatform/ObraFacil-Multiplatform-1.1.15-android-release.apk",
-        "sha256": "b6f705b5fbd5154e95b9310236235494a296fce5c94d4251729b2475b83ec1bb",
-        "size": 46636166,
+        "versionCode": 10116,
+        "versionName": "1.1.16",
+        "downloadUrl": "https://github.com/pirrimori/acid/releases/download/ObraFacil-Multiplatform/ObraFacil-Multiplatform-1.1.16-android-release.apk",
+        "sha256": "41c0d210c261796d68196a7a126c52a4f6e4a9a2e5623f1ca0c11432756b41e0",
+        "size": 46829858,
         "mandatory": false,
-        "notes": "ObraFácil 1.1.15: las estimaciones de la IA las aprueba usted, panel «Listo para enviar», certificaciones con todos los descuentos, avisos de descuadre, sincronización económica reforzada y mejoras de seguridad.",
-        "signature": "DujEFaGvAvNf9PfS/clBXLhM11fqOXcUz0LBkjWWlm7GtxSn8NL9dcRKP9Rsad5GL3UT61o9Ii8oCRLO0gDYpA=="
+        "notes": "ObraFácil 1.1.16: agenda con notificaciones, diario y mediciones de obra con fotos, fichas completas de cliente y obra, presupuesto con IA en una sola pantalla y «Enviar al cliente» por correo o WhatsApp con el PDF.",
+        "signature": "moexCBwNgWV4Ru+FD3BupMywIphLYzFtsgkpUK5TXwDEdjEOEjWI2vHwRsCyDqNjo4iX2QbvCLld54jXmJsqxQ=="
     },
     "desktop": {
-        "versionCode": 10115,
-        "versionName": "1.1.15",
-        "downloadUrl": "https://github.com/pirrimori/acid/releases/download/ObraFacil-Multiplatform/ObraFacil-Multiplatform-1.1.15-windows.msi",
-        "sha256": "0c6cfa45b64e81be379efda206e0b6bfd8a05d88a52690141daf3e7217e4ffc6",
-        "size": 271699968,
+        "versionCode": 10116,
+        "versionName": "1.1.16",
+        "downloadUrl": "https://github.com/pirrimori/acid/releases/download/ObraFacil-Multiplatform/ObraFacil-Multiplatform-1.1.16-windows.msi",
+        "sha256": "9ff6ff0e35e56eacda9a7db3e8503b72e10fdfe5926bf27532eb833ac3429a5b",
+        "size": 272588800,
         "mandatory": false,
-        "notes": "ObraFácil 1.1.15: las estimaciones de la IA las aprueba usted, panel «Listo para enviar», certificaciones con todos los descuentos, control de doble facturación, avisos de descuadre, IA por lotes más fiable y mejoras de seguridad.",
-        "signature": "9mjXL6qKXSrWGiP1KYEcrjn06edqKmAWSreSoVS+cCXxsfdAE1ujIZsA1ixxRCuFxuYqe7IwM3+g5IEDis4Dcw=="
+        "notes": "ObraFácil 1.1.16: Inicio con el trabajo del día, agenda y recordatorios, fichas completas de cliente y obra (diario, mediciones, modificados y costes), presupuesto con IA en una sola pantalla, soluciones constructivas y «Enviar al cliente» por correo o WhatsApp.",
+        "signature": "06y9AJS/M6hSRDhC9qSa48J3OMFtx0OB0kpAOxAAccE+xboTRn7LhkAhWanQKWXbSLnZ8NC21QjnPoN4vBXLGg=="
     }
 }
