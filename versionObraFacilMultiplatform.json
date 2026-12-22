@@ -1,22 +1,22 @@
 {
     "mobile": {
-        "versionCode": 10116,
-        "versionName": "1.1.16",
-        "downloadUrl": "https://github.com/pirrimori/acid/releases/download/ObraFacil-Multiplatform/ObraFacil-Multiplatform-1.1.16-android-release.apk",
-        "sha256": "41c0d210c261796d68196a7a126c52a4f6e4a9a2e5623f1ca0c11432756b41e0",
-        "size": 46829858,
+        "versionCode": 10117,
+        "versionName": "1.1.17",
+        "downloadUrl": "https://github.com/pirrimori/acid/releases/download/ObraFacil-Multiplatform/ObraFacil-Multiplatform-1.1.17-android-release.apk",
+        "sha256": "66e397be109906914662673756dab741415da8cfe918b47bec5ac85f97e559f5",
+        "size": 46838098,
         "mandatory": false,
-        "notes": "ObraFácil 1.1.16: agenda con notificaciones, diario y mediciones de obra con fotos, fichas completas de cliente y obra, presupuesto con IA en una sola pantalla y «Enviar al cliente» por correo o WhatsApp con el PDF.",
-        "signature": "moexCBwNgWV4Ru+FD3BupMywIphLYzFtsgkpUK5TXwDEdjEOEjWI2vHwRsCyDqNjo4iX2QbvCLld54jXmJsqxQ=="
+        "notes": "ObraFácil 1.1.17: agenda más sencilla con un único «Nuevo evento» y calendario para la fecha, Inicio más limpio y estadísticas y listados mejor ordenados.",
+        "signature": "1PUj9DCddPp2bC1BndlMUPIJ0OeoFcKqHHkBqN0FcI5R2hpEi1AhN6bS5rL+RcaYq+IbWendboi98G6EYVknyQ=="
     },
     "desktop": {
-        "versionCode": 10116,
-        "versionName": "1.1.16",
-        "downloadUrl": "https://github.com/pirrimori/acid/releases/download/ObraFacil-Multiplatform/ObraFacil-Multiplatform-1.1.16-windows.msi",
-        "sha256": "9ff6ff0e35e56eacda9a7db3e8503b72e10fdfe5926bf27532eb833ac3429a5b",
-        "size": 272588800,
+        "versionCode": 10117,
+        "versionName": "1.1.17",
+        "downloadUrl": "https://github.com/pirrimori/acid/releases/download/ObraFacil-Multiplatform/ObraFacil-Multiplatform-1.1.17-windows.msi",
+        "sha256": "2c60aab28bbb00b26b7d2b6a33cab118ed95f129d0ec508c7d223361527d7d7d",
+        "size": 272662528,
         "mandatory": false,
-        "notes": "ObraFácil 1.1.16: Inicio con el trabajo del día, agenda y recordatorios, fichas completas de cliente y obra (diario, mediciones, modificados y costes), presupuesto con IA en una sola pantalla, soluciones constructivas y «Enviar al cliente» por correo o WhatsApp.",
-        "signature": "06y9AJS/M6hSRDhC9qSa48J3OMFtx0OB0kpAOxAAccE+xboTRn7LhkAhWanQKWXbSLnZ8NC21QjnPoN4vBXLGg=="
+        "notes": "ObraFácil 1.1.17: agenda más sencilla con un único «Nuevo evento», Inicio más limpio, facturas, presupuestos y estadísticas mejor ordenados, y tablas legibles en ventanas pequeñas.",
+        "signature": "2Gr3eO+fGycdC0goMgo5qZ77CDN2wEw1IHDtSPXHKol7yXQeD0WDHNU/WtL9adh6E0pCWtSZpJXvrRUIANSW3g=="
     }
 }
