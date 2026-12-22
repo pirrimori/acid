@@ -1,27 +1,27 @@
 {
     "mobile":  {
-                   "versionCode":  10121,
-                   "versionName":  "1.1.21",
-                   "downloadUrl":  "https://github.com/pirrimori/acid/releases/download/JoinAceKMP/JoinAce-1.1.21-mobile-tablet-release.apk",
-                   "size":  23328755,
+                   "versionCode":  10122,
+                   "versionName":  "1.1.22",
+                   "downloadUrl":  "https://github.com/pirrimori/acid/releases/download/JoinAceKMP/JoinAce-1.1.22-mobile-tablet-release.apk",
+                   "size":  19314425,
                    "mandatory":  false,
-                   "notes":  "Recordatorios de la Guía TV (al empezar o hasta 30 min antes) y Novedades del proveedor. Inicio personalizable, tamaño de texto y modo de bajo consumo. Filtrar y ordenar en Películas y Series. Diagnóstico y actualización programada de cada lista. Listas y guías grandes más rápidas y con menos memoria. Las grabaciones aguantan cortes de red y avisan si necesitan JoinAce abierta. En Android, un directo ya no se queda cargando para siempre tras un corte del servidor."
+                   "notes":  "Cada cuenta guarda lo suyo: favoritos, progreso, episodios vistos, bloqueos, grabaciones y guía no se mezclan aunque dos cuentas compartan servidor. Barra de avance en películas y episodios. PiP automático opcional en Android 12 o posterior. En Windows ocupa menos de la mitad. Se puede navegar mientras se actualiza una lista grande. El control parental cubre también grabaciones, recordatorios y guardados antiguos, y un perfil infantil nunca ve contenido para adultos. Arregla cierres con listas M3U con direcciones repetidas y el arranque en Android 7."
                },
     "tv":  {
-               "versionCode":  10121,
-               "versionName":  "1.1.21",
-               "downloadUrl":  "https://github.com/pirrimori/acid/releases/download/JoinAceKMP/JoinAce-1.1.21-tv-release.apk",
-               "size":  23328751,
+               "versionCode":  10122,
+               "versionName":  "1.1.22",
+               "downloadUrl":  "https://github.com/pirrimori/acid/releases/download/JoinAceKMP/JoinAce-1.1.22-tv-release.apk",
+               "size":  19314425,
                "mandatory":  false,
-               "notes":  "Recordatorios de la Guía TV (al empezar o hasta 30 min antes) y Novedades del proveedor. Inicio personalizable, tamaño de texto y modo de bajo consumo. Filtrar y ordenar en Películas y Series. Diagnóstico y actualización programada de cada lista. Listas y guías grandes más rápidas y con menos memoria. Las grabaciones aguantan cortes de red y avisan si necesitan JoinAce abierta. En Android, un directo ya no se queda cargando para siempre tras un corte del servidor."
+               "notes":  "Cada cuenta guarda lo suyo: favoritos, progreso, episodios vistos, bloqueos, grabaciones y guía no se mezclan aunque dos cuentas compartan servidor. Barra de avance en películas y episodios. PiP automático opcional en Android 12 o posterior. En Windows ocupa menos de la mitad. Se puede navegar mientras se actualiza una lista grande. El control parental cubre también grabaciones, recordatorios y guardados antiguos, y un perfil infantil nunca ve contenido para adultos. Arregla cierres con listas M3U con direcciones repetidas y el arranque en Android 7."
            },
     "desktop":  {
-                    "versionCode":  10121,
-                    "versionName":  "1.1.21",
-                    "downloadUrl":  "https://github.com/pirrimori/acid/releases/download/JoinAceKMP/JoinAce-1.1.21-windows.msi",
-                    "sha256":  "9b55d1d2bcb8fb770a58f1bc8fb1d8af408b2c2879fa4ba1942145e235c2e1f7",
-                    "size":  341356816,
+                    "versionCode":  10122,
+                    "versionName":  "1.1.22",
+                    "downloadUrl":  "https://github.com/pirrimori/acid/releases/download/JoinAceKMP/JoinAce-1.1.22-windows.msi",
+                    "sha256":  "8ab43e0594aff4989c8cee185f667cb2a10adb5b05b26f3b5290cc2da808357d",
+                    "size":  157092127,
                     "mandatory":  false,
-                    "notes":  "Recordatorios de la Guía TV (al empezar o hasta 30 min antes) y Novedades del proveedor. Inicio personalizable, tamaño de texto y modo de bajo consumo. Filtrar y ordenar en Películas y Series. Diagnóstico y actualización programada de cada lista. Listas y guías grandes más rápidas y con menos memoria. Las grabaciones aguantan cortes de red y avisan si necesitan JoinAce abierta. En Android, un directo ya no se queda cargando para siempre tras un corte del servidor."
+                    "notes":  "Cada cuenta guarda lo suyo: favoritos, progreso, episodios vistos, bloqueos, grabaciones y guía no se mezclan aunque dos cuentas compartan servidor. Barra de avance en películas y episodios. PiP automático opcional en Android 12 o posterior. En Windows ocupa menos de la mitad. Se puede navegar mientras se actualiza una lista grande. El control parental cubre también grabaciones, recordatorios y guardados antiguos, y un perfil infantil nunca ve contenido para adultos. Arregla cierres con listas M3U con direcciones repetidas y el arranque en Android 7."
                 }
 }
