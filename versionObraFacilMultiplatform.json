@@ -1,22 +1,22 @@
 {
     "mobile": {
-        "versionCode": 10118,
-        "versionName": "1.1.18",
-        "downloadUrl": "https://github.com/pirrimori/acid/releases/download/ObraFacil-Multiplatform/ObraFacil-Multiplatform-1.1.18-android-release.apk",
-        "sha256": "9022b7e43da5cc0b957289d1da0a5c795d0bec03dc1d31a01872059b9bebc785",
-        "size": 47014474,
+        "versionCode": 10119,
+        "versionName": "1.1.19",
+        "downloadUrl": "https://github.com/pirrimori/acid/releases/download/ObraFacil-Multiplatform/ObraFacil-Multiplatform-1.1.19-android-release.apk",
+        "sha256": "e07f0c036f2f9431ddfdc4fecb0cdc7f07fe5a9849a1787f86a1d24a3361c60d",
+        "size": 47122686,
         "mandatory": false,
-        "notes": "ObraFácil 1.1.18: medidas compartidas o de medidor láser, órdenes por voz con confirmación, alternativas de presupuesto, presentación al cliente, planificación, firma digital de PDF y su firma manuscrita dibujada con el dedo.",
-        "signature": "rKh7tL3wep0gYGFIyGur66yAjd3DeC2EP9pmuRmoWN0jlvc1mM/WU4PVhjFSD0PQt8iJcZaVpXVzCcyFxUrnHw=="
+        "notes": "ObraFácil 1.1.19: firma digital visible en el recuadro de cada plantilla, respuesta del cliente (PDF devuelto o aceptación registrada), notificaciones de respuestas, y propuestas de IA sincronizadas con el ordenador. Portal de firma preparado (hay que publicarlo).",
+        "signature": "Tcmz53WJn+WCzcnMS9GhiVOWyXUamymz+hu61yHsZIkeucasaLq4lNV7/jLHJbRsK4ZEuieIAqxxstDbfJ7W+Q=="
     },
     "desktop": {
-        "versionCode": 10118,
-        "versionName": "1.1.18",
-        "downloadUrl": "https://github.com/pirrimori/acid/releases/download/ObraFacil-Multiplatform/ObraFacil-Multiplatform-1.1.18-windows.msi",
-        "sha256": "ceae5a99606f5b68fc97941e837855ef5430c58deebe3b7c1fbe34ed09d2a3d5",
-        "size": 273391616,
+        "versionCode": 10119,
+        "versionName": "1.1.19",
+        "downloadUrl": "https://github.com/pirrimori/acid/releases/download/ObraFacil-Multiplatform/ObraFacil-Multiplatform-1.1.19-windows.msi",
+        "sha256": "10345bf90d4b93ed5cbd024ad6c526fec599b30b81845b5cf80e937c609fe1ff",
+        "size": 274083840,
         "mandatory": false,
-        "notes": "ObraFácil 1.1.18: medidas de medidor láser, órdenes por voz con confirmación, alternativas de presupuesto, presentación al cliente, planificación en barras, firma digital de PDF con su certificado y bloque de firma configurable.",
-        "signature": "lrn22AJyPUrVshRum2IcGOslNYrbfVVCGqzm4vMQN4NGgAZJNaEN+CWf328Zco2pR2jJGJjAazblePEN+FXX+w=="
+        "notes": "ObraFácil 1.1.19: firma digital visible en el recuadro de cada plantilla, sin hojas solo para firmas; respuesta del cliente (PDF devuelto o aceptación registrada), avisos en Windows y en Inicio, propuestas de IA sincronizadas y portal de firma preparado (hay que publicarlo).",
+        "signature": "t6CkI9u3BvqdtSiqEiGufuB7He2E56w96i0bo/gMtNqT3DpFgVQwzPlHnixZ2uQ1YeWKg/oRXr6L702S15y9UQ=="
     }
 }
