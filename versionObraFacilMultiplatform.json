@@ -1,22 +1,22 @@
 {
     "mobile": {
-        "versionCode": 10117,
-        "versionName": "1.1.17",
-        "downloadUrl": "https://github.com/pirrimori/acid/releases/download/ObraFacil-Multiplatform/ObraFacil-Multiplatform-1.1.17-android-release.apk",
-        "sha256": "66e397be109906914662673756dab741415da8cfe918b47bec5ac85f97e559f5",
-        "size": 46838098,
+        "versionCode": 10118,
+        "versionName": "1.1.18",
+        "downloadUrl": "https://github.com/pirrimori/acid/releases/download/ObraFacil-Multiplatform/ObraFacil-Multiplatform-1.1.18-android-release.apk",
+        "sha256": "9022b7e43da5cc0b957289d1da0a5c795d0bec03dc1d31a01872059b9bebc785",
+        "size": 47014474,
         "mandatory": false,
-        "notes": "ObraFácil 1.1.17: agenda más sencilla con un único «Nuevo evento» y calendario para la fecha, Inicio más limpio y estadísticas y listados mejor ordenados.",
-        "signature": "1PUj9DCddPp2bC1BndlMUPIJ0OeoFcKqHHkBqN0FcI5R2hpEi1AhN6bS5rL+RcaYq+IbWendboi98G6EYVknyQ=="
+        "notes": "ObraFácil 1.1.18: medidas compartidas o de medidor láser, órdenes por voz con confirmación, alternativas de presupuesto, presentación al cliente, planificación, firma digital de PDF y su firma manuscrita dibujada con el dedo.",
+        "signature": "rKh7tL3wep0gYGFIyGur66yAjd3DeC2EP9pmuRmoWN0jlvc1mM/WU4PVhjFSD0PQt8iJcZaVpXVzCcyFxUrnHw=="
     },
     "desktop": {
-        "versionCode": 10117,
-        "versionName": "1.1.17",
-        "downloadUrl": "https://github.com/pirrimori/acid/releases/download/ObraFacil-Multiplatform/ObraFacil-Multiplatform-1.1.17-windows.msi",
-        "sha256": "2c60aab28bbb00b26b7d2b6a33cab118ed95f129d0ec508c7d223361527d7d7d",
-        "size": 272662528,
+        "versionCode": 10118,
+        "versionName": "1.1.18",
+        "downloadUrl": "https://github.com/pirrimori/acid/releases/download/ObraFacil-Multiplatform/ObraFacil-Multiplatform-1.1.18-windows.msi",
+        "sha256": "ceae5a99606f5b68fc97941e837855ef5430c58deebe3b7c1fbe34ed09d2a3d5",
+        "size": 273391616,
         "mandatory": false,
-        "notes": "ObraFácil 1.1.17: agenda más sencilla con un único «Nuevo evento», Inicio más limpio, facturas, presupuestos y estadísticas mejor ordenados, y tablas legibles en ventanas pequeñas.",
-        "signature": "2Gr3eO+fGycdC0goMgo5qZ77CDN2wEw1IHDtSPXHKol7yXQeD0WDHNU/WtL9adh6E0pCWtSZpJXvrRUIANSW3g=="
+        "notes": "ObraFácil 1.1.18: medidas de medidor láser, órdenes por voz con confirmación, alternativas de presupuesto, presentación al cliente, planificación en barras, firma digital de PDF con su certificado y bloque de firma configurable.",
+        "signature": "lrn22AJyPUrVshRum2IcGOslNYrbfVVCGqzm4vMQN4NGgAZJNaEN+CWf328Zco2pR2jJGJjAazblePEN+FXX+w=="
     }
 }
