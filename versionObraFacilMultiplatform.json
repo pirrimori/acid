@@ -1,22 +1,22 @@
 {
     "mobile": {
-        "versionCode": 10121,
-        "versionName": "1.1.21",
-        "downloadUrl": "https://github.com/pirrimori/acid/releases/download/ObraFacil-Multiplatform/ObraFacil-Multiplatform-1.1.21-android-release.apk",
-        "sha256": "4e99f95b10c2ed9d63eaac7a1dcb80b626690548f6f9b87c49d4d7cb28be25b5",
-        "size": 47174090,
+        "versionCode": 10122,
+        "versionName": "1.1.22",
+        "downloadUrl": "https://github.com/pirrimori/acid/releases/download/ObraFacil-Multiplatform/ObraFacil-Multiplatform-1.1.22-android-release.apk",
+        "sha256": "2e64ff0773a9db185fa05c82fab1f3409773bb0e66d088c6dbef64803aaaf2e9",
+        "size": 47175554,
         "mandatory": false,
-        "notes": "ObraFácil 1.1.21: «Enviar presupuesto» en un solo recorrido, con su firma y la pregunta de si lo ha enviado; «Ver PDF» siempre abre el vigente y todo lo anterior está en «Historial». Ampliaciones, conjuntos de partidas en el catálogo, firma más sencilla, partidas de la IA completas y «Mis partidas» solo cambia con su permiso. Actualice también el ordenador.",
-        "signature": "c7Fenlqe76iCA7CpKPTbngZIliYRhOCSqXNTMUJPiyCMG2CuGN6OASuAMXvjqN6lRQl+OFC04uu8N9EBfXuBbQ=="
+        "notes": "ObraFácil 1.1.22: las firmas del emisor y del cliente salen iguales y en su recuadro, también en las facturas. «Crear factura» desde el presupuesto aceptado, con una sola confirmación. La IA ya no se para a las 40 consultas: enseña el gasto, se puede detener y conserva lo hecho. Corregidos los conflictos del historial. Actualice también el ordenador.",
+        "signature": "W/h2S5zFmg5TtPRKai7pEXYfceglvW0tzQgTPzbH7kCajW7w3AUfHJ1lntnGs9MOCS0SICmjthkDrzQTkvsqIQ=="
     },
     "desktop": {
-        "versionCode": 10121,
-        "versionName": "1.1.21",
-        "downloadUrl": "https://github.com/pirrimori/acid/releases/download/ObraFacil-Multiplatform/ObraFacil-Multiplatform-1.1.21-windows.msi",
-        "sha256": "d4d15a87efb3ecee1cc4ea9a1d4955293f3522ac8829f64bf99c500c0bf92079",
-        "size": 274329600,
+        "versionCode": 10122,
+        "versionName": "1.1.22",
+        "downloadUrl": "https://github.com/pirrimori/acid/releases/download/ObraFacil-Multiplatform/ObraFacil-Multiplatform-1.1.22-windows.msi",
+        "sha256": "24e7fdd487e9afdc96319b566afa7c0e2866470ff72ed9e4d8ce9467c20783f3",
+        "size": 274350080,
         "mandatory": false,
-        "notes": "ObraFácil 1.1.21: «Enviar presupuesto» en un solo recorrido, con su firma y la pregunta de si lo ha enviado; «Ver PDF» siempre abre el vigente y todo lo anterior está en «Historial». Ampliaciones, conjuntos de partidas en el catálogo, firma más sencilla, partidas de la IA completas y «Mis partidas» solo cambia con su permiso.",
-        "signature": "PvLjPSf6AEXoxrveC+KXksqqn+YBDK02UEHRw+fajBPv9L+ArZwrFbggMPvoog1LkvtNnyaia044Xl3Pl5cDoA=="
+        "notes": "ObraFácil 1.1.22: las firmas del emisor y del cliente salen iguales y en su recuadro, también en las facturas. «Crear factura» desde el presupuesto aceptado, con una sola confirmación. La IA ya no se para a las 40 consultas: enseña el gasto, se puede detener y conserva lo hecho. Corregidos los conflictos del historial.",
+        "signature": "GMagfjw9YM4IZMVXS1BAK6bP/jT/Wes0IKlbVICNi3DmgEXGAE72kzrStoeMmZySeD9L8RUtCJR4qTuvK5TfiQ=="
     }
 }
