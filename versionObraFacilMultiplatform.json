@@ -1,22 +1,22 @@
 {
     "mobile": {
-        "versionCode": 10120,
-        "versionName": "1.1.20",
-        "downloadUrl": "https://github.com/pirrimori/acid/releases/download/ObraFacil-Multiplatform/ObraFacil-Multiplatform-1.1.20-android-release.apk",
-        "sha256": "2d568a8d47f5dec8c0579599ab6b2973cd8ff10900082d0135ea0253213518be",
-        "size": 47142822,
+        "versionCode": 10121,
+        "versionName": "1.1.21",
+        "downloadUrl": "https://github.com/pirrimori/acid/releases/download/ObraFacil-Multiplatform/ObraFacil-Multiplatform-1.1.21-android-release.apk",
+        "sha256": "4e99f95b10c2ed9d63eaac7a1dcb80b626690548f6f9b87c49d4d7cb28be25b5",
+        "size": 47174090,
         "mandatory": false,
-        "notes": "ObraFácil 1.1.20: «Compartir» manda el PDF del presupuesto y «Enviar solicitud de firma» manda por WhatsApp o correo un enlace seguro, sin PDF, para que el cliente lo revise y firme. Estado de la firma y documentos firmados, a la vista en cada presupuesto. Actualice también el ordenador.",
-        "signature": "uhcq68VSTHL5jJevIrYTEjPhAh9bpYuW2fe9Y3L1kbUrznEo+i8wDa8LVCWZGti8V5iSlWPl+VZ2RtJSiWFAAQ=="
+        "notes": "ObraFácil 1.1.21: «Enviar presupuesto» en un solo recorrido, con su firma y la pregunta de si lo ha enviado; «Ver PDF» siempre abre el vigente y todo lo anterior está en «Historial». Ampliaciones, conjuntos de partidas en el catálogo, firma más sencilla, partidas de la IA completas y «Mis partidas» solo cambia con su permiso. Actualice también el ordenador.",
+        "signature": "c7Fenlqe76iCA7CpKPTbngZIliYRhOCSqXNTMUJPiyCMG2CuGN6OASuAMXvjqN6lRQl+OFC04uu8N9EBfXuBbQ=="
     },
     "desktop": {
-        "versionCode": 10120,
-        "versionName": "1.1.20",
-        "downloadUrl": "https://github.com/pirrimori/acid/releases/download/ObraFacil-Multiplatform/ObraFacil-Multiplatform-1.1.20-windows.msi",
-        "sha256": "8f810ae73722ae866244f1abcd1eb29206104bec46b595431c5c161554f783aa",
-        "size": 274145280,
+        "versionCode": 10121,
+        "versionName": "1.1.21",
+        "downloadUrl": "https://github.com/pirrimori/acid/releases/download/ObraFacil-Multiplatform/ObraFacil-Multiplatform-1.1.21-windows.msi",
+        "sha256": "d4d15a87efb3ecee1cc4ea9a1d4955293f3522ac8829f64bf99c500c0bf92079",
+        "size": 274329600,
         "mandatory": false,
-        "notes": "ObraFácil 1.1.20: «Compartir» manda el PDF del presupuesto y «Enviar solicitud de firma» manda por WhatsApp o correo un enlace seguro, sin PDF, para que el cliente lo revise y firme. Estado de la firma y documentos firmados, a la vista en cada presupuesto.",
-        "signature": "Ha87y1yNKjjDHkcQvATdgWaUTMl4z9hYqN3sw4O0oDR6++8j+2PcBCHVhJbdcJuLlEru7DGVxAUVL1moyFOaIQ=="
+        "notes": "ObraFácil 1.1.21: «Enviar presupuesto» en un solo recorrido, con su firma y la pregunta de si lo ha enviado; «Ver PDF» siempre abre el vigente y todo lo anterior está en «Historial». Ampliaciones, conjuntos de partidas en el catálogo, firma más sencilla, partidas de la IA completas y «Mis partidas» solo cambia con su permiso.",
+        "signature": "PvLjPSf6AEXoxrveC+KXksqqn+YBDK02UEHRw+fajBPv9L+ArZwrFbggMPvoog1LkvtNnyaia044Xl3Pl5cDoA=="
     }
 }
