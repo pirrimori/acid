@@ -1,22 +1,22 @@
 {
     "mobile": {
-        "versionCode": 10123,
-        "versionName": "1.1.23",
-        "downloadUrl": "https://github.com/pirrimori/acid/releases/download/ObraFacil-Multiplatform/ObraFacil-Multiplatform-1.1.23-android-release.apk",
-        "sha256": "4f4b6229ecddd66c42f2859d7f97f8a2bdd4eb7d3121ba9570b1f5ca6d1996fc",
-        "size": 47414430,
+        "versionCode": 10124,
+        "versionName": "1.1.24",
+        "downloadUrl": "https://github.com/pirrimori/acid/releases/download/ObraFacil-Multiplatform/ObraFacil-Multiplatform-1.1.24-android-release.apk",
+        "sha256": "576327fba95220c4f49f593bfc46cb70fcc7cab24265535c6ab7859f369625da",
+        "size": 47859832,
         "mandatory": false,
-        "notes": "ObraFácil 1.1.23: nuevo «Planos y mediciones» en cada obra: apunte las estancias, dicte lo que hay que hacer, dibuje el plano si quiere y cree el presupuesto con sus partidas y sus precios primero. Tarifas en Excel o CSV y comparador entre bancos. Un solo menú «⋯» en presupuestos y facturas, firmas en un recuadro compacto y calendario en todas las fechas. Actualice también el ordenador.",
-        "signature": "0tWvr1BxaGo41rlHkavzpgwVUWZzZ2l+tY8aMfGU42lTLCUNjHITcc3220x497uGxC6cyucqPlG5AoBm4ghlZw=="
+        "notes": "ObraFácil 1.1.24: «Planos y mediciones» en el menú, sin necesidad de cliente ni obra, con plantillas, croquis a mano alzada y un editor nuevo. Presupuestos desde los planos, con o sin IA (Claude o Qwen): la propuesta se revisa y se cambia antes de crear nada; corregido el bloqueo al prepararla. Firma digital con su certificado (FNMT u otro), a mano o al enviar. Trabajo sin conexión, interruptor para pausar la sincronización y «Ayuda y manual» dentro de la aplicación. Actualice también el ordenador.",
+        "signature": "V0bmE6rCQ4NZgz6KRlpg0/s/Zj0YOmAOsgWPihkSWvM8aBVqOXA/wuvOR3Ac55fT9+LyPCUn4pvjU3Qlna061Q=="
     },
     "desktop": {
-        "versionCode": 10123,
-        "versionName": "1.1.23",
-        "downloadUrl": "https://github.com/pirrimori/acid/releases/download/ObraFacil-Multiplatform/ObraFacil-Multiplatform-1.1.23-windows.msi",
-        "sha256": "f63cdd8d780f023cb59d6f28c52d033dd74d436e33c678c45434d937a7e48f2c",
-        "size": 275394560,
+        "versionCode": 10124,
+        "versionName": "1.1.24",
+        "downloadUrl": "https://github.com/pirrimori/acid/releases/download/ObraFacil-Multiplatform/ObraFacil-Multiplatform-1.1.24-windows.msi",
+        "sha256": "51ba11e511a99292f479f419d52380cdd7aae535c5ec49f0e64665f1229df14d",
+        "size": 276463616,
         "mandatory": false,
-        "notes": "ObraFácil 1.1.23: nuevo «Planos y mediciones» en cada obra: apunte las estancias, dicte lo que hay que hacer, dibuje el plano si quiere y cree el presupuesto con sus partidas y sus precios primero. Tarifas en Excel o CSV y comparador entre bancos. Un solo menú «⋯» en presupuestos y facturas, firmas en un recuadro compacto y calendario en todas las fechas. La conexión con el teléfono se recupera sola.",
-        "signature": "NRqjM+cYLlxwyVI1GxVXqm5ZdGC8GoDzrUbW8O84Kk6ia4OcRu4SJGrM/XndPF4q4IXJMxtIQlnWk5pA2lMPgg=="
+        "notes": "ObraFácil 1.1.24: «Planos y mediciones» en el menú, sin necesidad de cliente ni obra, con plantillas, croquis a mano alzada y un editor nuevo. Presupuestos desde los planos, con o sin IA (Claude o Qwen): la propuesta se revisa y se cambia antes de crear nada; corregido el bloqueo al prepararla. Firma digital con su certificado (FNMT u otro), a mano o al enviar. Trabajo sin conexión, interruptor para pausar la sincronización y «Ayuda y manual» dentro de la aplicación. Actualice también los teléfonos.",
+        "signature": "i+uaDlzGnVFZtWktJOmsxu/aMD4VJswpW6igSznxVardnoFfjAxbNss+hVj/byyFtsxnc5TTQhqetRKnxLL4Nw=="
     }
 }
