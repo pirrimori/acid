@@ -1,22 +1,22 @@
 {
     "mobile": {
-        "versionCode": 10124,
-        "versionName": "1.1.24",
-        "downloadUrl": "https://github.com/pirrimori/acid/releases/download/ObraFacil-Multiplatform/ObraFacil-Multiplatform-1.1.24-android-release.apk",
-        "sha256": "576327fba95220c4f49f593bfc46cb70fcc7cab24265535c6ab7859f369625da",
-        "size": 47859832,
+        "versionCode": 10125,
+        "versionName": "1.1.25",
+        "downloadUrl": "https://github.com/pirrimori/acid/releases/download/ObraFacil-Multiplatform/ObraFacil-Multiplatform-1.1.25-android-release.apk",
+        "sha256": "b1a851392f92f30e96350846fe9c00104c59dd90587f5da70a86bb4ab1e4ef98",
+        "size": 47958208,
         "mandatory": false,
-        "notes": "ObraFácil 1.1.24: «Planos y mediciones» en el menú, sin necesidad de cliente ni obra, con plantillas, croquis a mano alzada y un editor nuevo. Presupuestos desde los planos, con o sin IA (Claude o Qwen): la propuesta se revisa y se cambia antes de crear nada; corregido el bloqueo al prepararla. Firma digital con su certificado (FNMT u otro), a mano o al enviar. Trabajo sin conexión, interruptor para pausar la sincronización y «Ayuda y manual» dentro de la aplicación. Actualice también el ordenador.",
-        "signature": "V0bmE6rCQ4NZgz6KRlpg0/s/Zj0YOmAOsgWPihkSWvM8aBVqOXA/wuvOR3Ac55fT9+LyPCUn4pvjU3Qlna061Q=="
+        "notes": "ObraFácil 1.1.25: editor de planos más estable y preciso. El teclado de Android ya no se cierra al cambiar nombres y medidas; al mover una pared solo se mueve esa; los huecos de milímetros se cierran con el imán o escribiendo la distancia. El plano ocupa casi toda la pantalla, con cotas más limpias y elementos nuevos de climatización, comercio y mobiliario. Un solo control de sincronización. Actualice también el ordenador.",
+        "signature": "ltpUcGn4OHMSERysNTJ9cGpCZ2qKfbfTwpd2Y5CsVy0lfvzxakp1h/9PA2GzYaSl/kPEl83pcu+iJmz1Q8w6pA=="
     },
     "desktop": {
-        "versionCode": 10124,
-        "versionName": "1.1.24",
-        "downloadUrl": "https://github.com/pirrimori/acid/releases/download/ObraFacil-Multiplatform/ObraFacil-Multiplatform-1.1.24-windows.msi",
-        "sha256": "51ba11e511a99292f479f419d52380cdd7aae535c5ec49f0e64665f1229df14d",
-        "size": 276463616,
+        "versionCode": 10125,
+        "versionName": "1.1.25",
+        "downloadUrl": "https://github.com/pirrimori/acid/releases/download/ObraFacil-Multiplatform/ObraFacil-Multiplatform-1.1.25-windows.msi",
+        "sha256": "d440959dec10bcc7b5e3276871a1614ce522cbd3c70dc966437596179b81a706",
+        "size": 276656128,
         "mandatory": false,
-        "notes": "ObraFácil 1.1.24: «Planos y mediciones» en el menú, sin necesidad de cliente ni obra, con plantillas, croquis a mano alzada y un editor nuevo. Presupuestos desde los planos, con o sin IA (Claude o Qwen): la propuesta se revisa y se cambia antes de crear nada; corregido el bloqueo al prepararla. Firma digital con su certificado (FNMT u otro), a mano o al enviar. Trabajo sin conexión, interruptor para pausar la sincronización y «Ayuda y manual» dentro de la aplicación. Actualice también los teléfonos.",
-        "signature": "i+uaDlzGnVFZtWktJOmsxu/aMD4VJswpW6igSznxVardnoFfjAxbNss+hVj/byyFtsxnc5TTQhqetRKnxLL4Nw=="
+        "notes": "ObraFácil 1.1.25: editor de planos más estable y preciso. El teclado de Android ya no se cierra al cambiar nombres y medidas; al mover una pared solo se mueve esa; los huecos de milímetros se cierran con el imán o escribiendo la distancia. El plano ocupa casi toda la pantalla, con cotas más limpias y elementos nuevos de climatización, comercio y mobiliario. Un solo control de sincronización. Actualice también los teléfonos.",
+        "signature": "ImLy/6bMw5p9YZHaUXouYlVR8tcUPu03+jQMS7fLLGF46RsjRnP88A9ekBMeDDlaHuDwdmVZ0vw4CRG0JpyFxw=="
     }
 }
